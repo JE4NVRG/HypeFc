@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T12:01:31.155Z",
+  "generated_at": "2026-11-29T12:02:52.554Z",
   "season": 2026,
   "simulacoes": 5000,
   "metodo": "temporada simulada 5000 vezes a partir da tabela de pontos atual e do calendario da ESPN, com as probabilidades Elo+Poisson do proprio site; desempate por pontos e rating",
@@ -9,7 +9,7 @@
       "league_id": "BSA",
       "league_name": "Brasileirao",
       "slug": "bra.1",
-      "jogos_restantes": 17,
+      "jogos_restantes": 16,
       "rodadas_totais": 38,
       "rodadas_publicadas": 38,
       "rodadas_aproximadas": 0,
@@ -81,9 +81,9 @@
           "apelido": "Bahia",
           "rating_name": "Bahia",
           "pos": 6,
-          "pts": 54,
-          "jogos": 36,
-          "rating": 1515.8,
+          "pts": 57,
+          "jogos": 37,
+          "rating": 1526.2,
           "p_titulo": 0,
           "p_g4": 0,
           "p_zona": 0
@@ -170,7 +170,7 @@
           "rating": 1472,
           "p_titulo": 0,
           "p_g4": 0,
-          "p_zona": 0.006
+          "p_zona": 0.002
         },
         {
           "team": "Botafogo",
@@ -178,11 +178,11 @@
           "rating_name": "Botafogo",
           "pos": 14,
           "pts": 43,
-          "jogos": 36,
-          "rating": 1461.9,
+          "jogos": 37,
+          "rating": 1451.5,
           "p_titulo": 0,
           "p_g4": 0,
-          "p_zona": 0.08
+          "p_zona": 0.166
         },
         {
           "team": "Corinthians",
@@ -194,7 +194,7 @@
           "rating": 1464.7,
           "p_titulo": 0,
           "p_g4": 0,
-          "p_zona": 0.343
+          "p_zona": 0.293
         },
         {
           "team": "Grêmio",
@@ -206,7 +206,7 @@
           "rating": 1473.5,
           "p_titulo": 0,
           "p_g4": 0,
-          "p_zona": 0.321
+          "p_zona": 0.298
         },
         {
           "team": "Mirassol",
@@ -218,7 +218,7 @@
           "rating": 1474.1,
           "p_titulo": 0,
           "p_g4": 0,
-          "p_zona": 0.27
+          "p_zona": 0.274
         },
         {
           "team": "Internacional",
@@ -230,7 +230,7 @@
           "rating": 1450.3,
           "p_titulo": 0,
           "p_g4": 0,
-          "p_zona": 0.98
+          "p_zona": 0.968
         },
         {
           "team": "Remo",
@@ -262,7 +262,7 @@
       "league_id": "PL",
       "league_name": "Premier League",
       "slug": "eng.1",
-      "jogos_restantes": 69,
+      "jogos_restantes": 65,
       "rodadas_totais": 38,
       "rodadas_publicadas": 18,
       "rodadas_aproximadas": 20,
@@ -277,8 +277,8 @@
           "pts": 28,
           "jogos": 11,
           "rating": 1571.9,
-          "p_titulo": 0.71,
-          "p_g4": 0.966,
+          "p_titulo": 0.699,
+          "p_g4": 0.959,
           "p_zona": 0
         },
         {
@@ -289,9 +289,9 @@
           "pts": 22,
           "jogos": 11,
           "rating": 1538.3,
-          "p_titulo": 0.107,
-          "p_g4": 0.671,
-          "p_zona": 0.001
+          "p_titulo": 0.093,
+          "p_g4": 0.645,
+          "p_zona": 0
         },
         {
           "team": "Liverpool",
@@ -301,8 +301,8 @@
           "pts": 21,
           "jogos": 11,
           "rating": 1535.1,
-          "p_titulo": 0.067,
-          "p_g4": 0.572,
+          "p_titulo": 0.07,
+          "p_g4": 0.562,
           "p_zona": 0.001
         },
         {
@@ -313,45 +313,45 @@
           "pts": 22,
           "jogos": 11,
           "rating": 1526.5,
-          "p_titulo": 0.06,
-          "p_g4": 0.54,
-          "p_zona": 0.001
+          "p_titulo": 0.058,
+          "p_g4": 0.508,
+          "p_zona": 0
         },
         {
           "team": "Brentford",
           "apelido": "Brentford",
           "rating_name": "Brentford",
-          "pos": 6,
-          "pts": 17,
-          "jogos": 11,
-          "rating": 1516,
-          "p_titulo": 0.015,
-          "p_g4": 0.212,
-          "p_zona": 0.017
-        },
-        {
-          "team": "AFC Bournemouth",
-          "apelido": "Bournemouth",
-          "rating_name": "AFC Bournemouth",
           "pos": 5,
-          "pts": 18,
-          "jogos": 11,
-          "rating": 1519.9,
-          "p_titulo": 0.013,
-          "p_g4": 0.28,
-          "p_zona": 0.008
+          "pts": 20,
+          "jogos": 12,
+          "rating": 1526.6,
+          "p_titulo": 0.028,
+          "p_g4": 0.348,
+          "p_zona": 0.005
         },
         {
           "team": "Leeds United",
           "apelido": "Leeds",
           "rating_name": "Leeds United",
+          "pos": 6,
+          "pts": 20,
+          "jogos": 12,
+          "rating": 1525.5,
+          "p_titulo": 0.02,
+          "p_g4": 0.284,
+          "p_zona": 0.004
+        },
+        {
+          "team": "AFC Bournemouth",
+          "apelido": "Bournemouth",
+          "rating_name": "AFC Bournemouth",
           "pos": 7,
-          "pts": 17,
+          "pts": 18,
           "jogos": 11,
-          "rating": 1518.8,
-          "p_titulo": 0.011,
-          "p_g4": 0.226,
-          "p_zona": 0.012
+          "rating": 1519.9,
+          "p_titulo": 0.017,
+          "p_g4": 0.234,
+          "p_zona": 0.008
         },
         {
           "team": "Everton",
@@ -361,21 +361,9 @@
           "pts": 16,
           "jogos": 11,
           "rating": 1509.7,
-          "p_titulo": 0.007,
-          "p_g4": 0.159,
-          "p_zona": 0.023
-        },
-        {
-          "team": "Hull City",
-          "apelido": "Hull",
-          "rating_name": "Hull City",
-          "pos": 11,
-          "pts": 14,
-          "jogos": 11,
-          "rating": 1498.3,
-          "p_titulo": 0.003,
-          "p_g4": 0.066,
-          "p_zona": 0.064
+          "p_titulo": 0.006,
+          "p_g4": 0.134,
+          "p_zona": 0.025
         },
         {
           "team": "Tottenham Hotspur",
@@ -385,45 +373,21 @@
           "pts": 15,
           "jogos": 11,
           "rating": 1500.1,
-          "p_titulo": 0.002,
-          "p_g4": 0.086,
-          "p_zona": 0.047
+          "p_titulo": 0.003,
+          "p_g4": 0.076,
+          "p_zona": 0.048
         },
         {
           "team": "Aston Villa",
           "apelido": "Aston Villa",
           "rating_name": "Aston Villa",
-          "pos": 12,
-          "pts": 14,
-          "jogos": 11,
-          "rating": 1500.8,
+          "pos": 11,
+          "pts": 15,
+          "jogos": 12,
+          "rating": 1502,
           "p_titulo": 0.002,
-          "p_g4": 0.08,
-          "p_zona": 0.053
-        },
-        {
-          "team": "Newcastle United",
-          "apelido": "Newcastle",
-          "rating_name": "Newcastle United",
-          "pos": 13,
-          "pts": 13,
-          "jogos": 11,
-          "rating": 1488.9,
-          "p_titulo": 0.002,
-          "p_g4": 0.041,
-          "p_zona": 0.112
-        },
-        {
-          "team": "Fulham",
-          "apelido": "Fulham",
-          "rating_name": "Fulham",
-          "pos": 16,
-          "pts": 11,
-          "jogos": 11,
-          "rating": 1487.6,
-          "p_titulo": 0.001,
-          "p_g4": 0.015,
-          "p_zona": 0.207
+          "p_g4": 0.068,
+          "p_zona": 0.049
         },
         {
           "team": "Chelsea",
@@ -433,9 +397,33 @@
           "pts": 16,
           "jogos": 12,
           "rating": 1485.3,
-          "p_titulo": 0,
-          "p_g4": 0.045,
-          "p_zona": 0.077
+          "p_titulo": 0.001,
+          "p_g4": 0.046,
+          "p_zona": 0.065
+        },
+        {
+          "team": "Hull City",
+          "apelido": "Hull",
+          "rating_name": "Hull City",
+          "pos": 12,
+          "pts": 14,
+          "jogos": 11,
+          "rating": 1498.3,
+          "p_titulo": 0.001,
+          "p_g4": 0.059,
+          "p_zona": 0.056
+        },
+        {
+          "team": "Newcastle United",
+          "apelido": "Newcastle",
+          "rating_name": "Newcastle United",
+          "pos": 13,
+          "pts": 13,
+          "jogos": 11,
+          "rating": 1488.9,
+          "p_titulo": 0.001,
+          "p_g4": 0.036,
+          "p_zona": 0.086
         },
         {
           "team": "Nottingham Forest",
@@ -446,32 +434,44 @@
           "jogos": 12,
           "rating": 1476.1,
           "p_titulo": 0,
-          "p_g4": 0.009,
-          "p_zona": 0.296
-        },
-        {
-          "team": "Coventry City",
-          "apelido": "Coventry",
-          "rating_name": "Coventry City",
-          "pos": 15,
-          "pts": 12,
-          "jogos": 11,
-          "rating": 1472.5,
-          "p_titulo": 0,
-          "p_g4": 0.016,
-          "p_zona": 0.211
+          "p_g4": 0.008,
+          "p_zona": 0.27
         },
         {
           "team": "Ipswich Town",
           "apelido": "Ipswich",
           "rating_name": "Ipswich Town",
+          "pos": 15,
+          "pts": 12,
+          "jogos": 12,
+          "rating": 1471.7,
+          "p_titulo": 0,
+          "p_g4": 0.008,
+          "p_zona": 0.267
+        },
+        {
+          "team": "Coventry City",
+          "apelido": "Coventry",
+          "rating_name": "Coventry City",
+          "pos": 16,
+          "pts": 12,
+          "jogos": 12,
+          "rating": 1465.7,
+          "p_titulo": 0,
+          "p_g4": 0.009,
+          "p_zona": 0.274
+        },
+        {
+          "team": "Fulham",
+          "apelido": "Fulham",
+          "rating_name": "Fulham",
           "pos": 17,
           "pts": 11,
           "jogos": 11,
-          "rating": 1472.9,
+          "rating": 1487.6,
           "p_titulo": 0,
-          "p_g4": 0.011,
-          "p_zona": 0.275
+          "p_g4": 0.014,
+          "p_zona": 0.183
         },
         {
           "team": "Sunderland",
@@ -482,8 +482,8 @@
           "jogos": 11,
           "rating": 1468.9,
           "p_titulo": 0,
-          "p_g4": 0.003,
-          "p_zona": 0.417
+          "p_g4": 0.004,
+          "p_zona": 0.395
         },
         {
           "team": "Manchester United",
@@ -491,11 +491,11 @@
           "rating_name": "Manchester United",
           "pos": 19,
           "pts": 8,
-          "jogos": 11,
-          "rating": 1465.4,
+          "jogos": 12,
+          "rating": 1454.9,
           "p_titulo": 0,
-          "p_g4": 0.003,
-          "p_zona": 0.479
+          "p_g4": 0.001,
+          "p_zona": 0.608
         },
         {
           "team": "Crystal Palace",
@@ -506,8 +506,8 @@
           "jogos": 11,
           "rating": 1446.9,
           "p_titulo": 0,
-          "p_g4": 0.001,
-          "p_zona": 0.7
+          "p_g4": 0,
+          "p_zona": 0.656
         }
       ]
     },
@@ -515,7 +515,7 @@
       "league_id": "PD",
       "league_name": "La Liga",
       "slug": "esp.1",
-      "jogos_restantes": 42,
+      "jogos_restantes": 38,
       "rodadas_totais": 38,
       "rodadas_publicadas": 18,
       "rodadas_aproximadas": 20,
@@ -530,32 +530,32 @@
           "pts": 36,
           "jogos": 13,
           "rating": 1593.6,
-          "p_titulo": 0.619,
-          "p_g4": 0.997,
-          "p_zona": 0
-        },
-        {
-          "team": "Real Madrid",
-          "apelido": "Real Madrid",
-          "rating_name": "Real Madrid",
-          "pos": 2,
-          "pts": 33,
-          "jogos": 13,
-          "rating": 1580.5,
-          "p_titulo": 0.239,
-          "p_g4": 0.975,
+          "p_titulo": 0.657,
+          "p_g4": 0.996,
           "p_zona": 0
         },
         {
           "team": "Atlético Madrid",
           "apelido": "Atlético",
           "rating_name": "Atlético Madrid",
+          "pos": 2,
+          "pts": 34,
+          "jogos": 14,
+          "rating": 1580.8,
+          "p_titulo": 0.225,
+          "p_g4": 0.973,
+          "p_zona": 0
+        },
+        {
+          "team": "Real Madrid",
+          "apelido": "Real Madrid",
+          "rating_name": "Real Madrid",
           "pos": 3,
-          "pts": 31,
-          "jogos": 13,
-          "rating": 1571.8,
-          "p_titulo": 0.113,
-          "p_g4": 0.934,
+          "pts": 33,
+          "jogos": 14,
+          "rating": 1566.1,
+          "p_titulo": 0.108,
+          "p_g4": 0.931,
           "p_zona": 0
         },
         {
@@ -564,10 +564,10 @@
           "rating_name": "Real Betis",
           "pos": 4,
           "pts": 27,
-          "jogos": 13,
-          "rating": 1551.7,
-          "p_titulo": 0.028,
-          "p_g4": 0.741,
+          "jogos": 14,
+          "rating": 1537.6,
+          "p_titulo": 0.009,
+          "p_g4": 0.558,
           "p_zona": 0
         },
         {
@@ -579,7 +579,7 @@
           "jogos": 13,
           "rating": 1517.2,
           "p_titulo": 0.001,
-          "p_g4": 0.168,
+          "p_g4": 0.207,
           "p_zona": 0.002
         },
         {
@@ -591,44 +591,44 @@
           "jogos": 14,
           "rating": 1503.2,
           "p_titulo": 0,
-          "p_g4": 0.044,
-          "p_zona": 0.013
-        },
-        {
-          "team": "Sevilla",
-          "apelido": "Sevilla",
-          "rating_name": "Sevilla",
-          "pos": 7,
-          "pts": 19,
-          "jogos": 13,
-          "rating": 1504.9,
-          "p_titulo": 0,
-          "p_g4": 0.062,
-          "p_zona": 0.01
+          "p_g4": 0.056,
+          "p_zona": 0.014
         },
         {
           "team": "Athletic Club",
           "apelido": "Athletic",
           "rating_name": "Athletic Club",
-          "pos": 8,
-          "pts": 16,
-          "jogos": 12,
-          "rating": 1494.7,
+          "pos": 7,
+          "pts": 19,
+          "jogos": 13,
+          "rating": 1504.8,
           "p_titulo": 0,
-          "p_g4": 0.024,
-          "p_zona": 0.038
+          "p_g4": 0.069,
+          "p_zona": 0.013
         },
         {
           "team": "Alavés",
           "apelido": "Alavés",
           "rating_name": "Alavés",
-          "pos": 9,
-          "pts": 16,
-          "jogos": 13,
-          "rating": 1488.4,
+          "pos": 8,
+          "pts": 19,
+          "jogos": 14,
+          "rating": 1502.7,
           "p_titulo": 0,
-          "p_g4": 0.015,
-          "p_zona": 0.058
+          "p_g4": 0.055,
+          "p_zona": 0.014
+        },
+        {
+          "team": "Sevilla",
+          "apelido": "Sevilla",
+          "rating_name": "Sevilla",
+          "pos": 9,
+          "pts": 19,
+          "jogos": 13,
+          "rating": 1504.9,
+          "p_titulo": 0,
+          "p_g4": 0.083,
+          "p_zona": 0.009
         },
         {
           "team": "Villarreal",
@@ -639,8 +639,8 @@
           "jogos": 13,
           "rating": 1485.6,
           "p_titulo": 0,
-          "p_g4": 0.006,
-          "p_zona": 0.071
+          "p_g4": 0.012,
+          "p_zona": 0.086
         },
         {
           "team": "Espanyol",
@@ -651,8 +651,8 @@
           "jogos": 13,
           "rating": 1485.7,
           "p_titulo": 0,
-          "p_g4": 0.01,
-          "p_zona": 0.075
+          "p_g4": 0.012,
+          "p_zona": 0.079
         },
         {
           "team": "Deportivo",
@@ -663,56 +663,56 @@
           "jogos": 13,
           "rating": 1490.7,
           "p_titulo": 0,
-          "p_g4": 0.008,
-          "p_zona": 0.073
-        },
-        {
-          "team": "Osasuna",
-          "apelido": "Osasuna",
-          "rating_name": "Osasuna",
-          "pos": 13,
-          "pts": 15,
-          "jogos": 13,
-          "rating": 1479.8,
-          "p_titulo": 0,
-          "p_g4": 0.007,
-          "p_zona": 0.1
-        },
-        {
-          "team": "Celta Vigo",
-          "apelido": "Celta Vigo",
-          "rating_name": "Celta Vigo",
-          "pos": 14,
-          "pts": 13,
-          "jogos": 13,
-          "rating": 1481,
-          "p_titulo": 0,
-          "p_g4": 0.003,
-          "p_zona": 0.18
-        },
-        {
-          "team": "Levante",
-          "apelido": "Levante",
-          "rating_name": "Levante",
-          "pos": 15,
-          "pts": 12,
-          "jogos": 14,
-          "rating": 1465.9,
-          "p_titulo": 0,
-          "p_g4": 0,
-          "p_zona": 0.391
+          "p_g4": 0.015,
+          "p_zona": 0.08
         },
         {
           "team": "Rayo Vallecano",
           "apelido": "Rayo",
           "rating_name": "Rayo Vallecano",
-          "pos": 16,
-          "pts": 12,
-          "jogos": 12,
-          "rating": 1472.2,
+          "pos": 13,
+          "pts": 15,
+          "jogos": 13,
+          "rating": 1486.2,
+          "p_titulo": 0,
+          "p_g4": 0.016,
+          "p_zona": 0.054
+        },
+        {
+          "team": "Osasuna",
+          "apelido": "Osasuna",
+          "rating_name": "Osasuna",
+          "pos": 14,
+          "pts": 15,
+          "jogos": 13,
+          "rating": 1479.8,
+          "p_titulo": 0,
+          "p_g4": 0.009,
+          "p_zona": 0.099
+        },
+        {
+          "team": "Celta Vigo",
+          "apelido": "Celta Vigo",
+          "rating_name": "Celta Vigo",
+          "pos": 15,
+          "pts": 13,
+          "jogos": 13,
+          "rating": 1481,
           "p_titulo": 0,
           "p_g4": 0.003,
-          "p_zona": 0.176
+          "p_zona": 0.169
+        },
+        {
+          "team": "Levante",
+          "apelido": "Levante",
+          "rating_name": "Levante",
+          "pos": 16,
+          "pts": 12,
+          "jogos": 14,
+          "rating": 1465.9,
+          "p_titulo": 0,
+          "p_g4": 0,
+          "p_zona": 0.369
         },
         {
           "team": "Valencia",
@@ -724,7 +724,7 @@
           "rating": 1469.6,
           "p_titulo": 0,
           "p_g4": 0.001,
-          "p_zona": 0.266
+          "p_zona": 0.268
         },
         {
           "team": "Getafe",
@@ -735,8 +735,8 @@
           "jogos": 13,
           "rating": 1465.9,
           "p_titulo": 0,
-          "p_g4": 0,
-          "p_zona": 0.296
+          "p_g4": 0.001,
+          "p_zona": 0.291
         },
         {
           "team": "Elche",
@@ -744,11 +744,11 @@
           "rating_name": "Elche",
           "pos": 19,
           "pts": 11,
-          "jogos": 13,
-          "rating": 1467.8,
+          "jogos": 14,
+          "rating": 1458.8,
           "p_titulo": 0,
-          "p_g4": 0.001,
-          "p_zona": 0.363
+          "p_g4": 0,
+          "p_zona": 0.508
         },
         {
           "team": "Málaga",
@@ -756,11 +756,11 @@
           "rating_name": "Málaga",
           "pos": 20,
           "pts": 5,
-          "jogos": 13,
-          "rating": 1429.9,
+          "jogos": 14,
+          "rating": 1419.8,
           "p_titulo": 0,
           "p_g4": 0,
-          "p_zona": 0.89
+          "p_zona": 0.946
         }
       ]
     },
@@ -768,7 +768,7 @@
       "league_id": "SA",
       "league_name": "Serie A",
       "slug": "ita.1",
-      "jogos_restantes": 39,
+      "jogos_restantes": 35,
       "rodadas_totais": 38,
       "rodadas_publicadas": 16,
       "rodadas_aproximadas": 22,
@@ -780,35 +780,35 @@
           "apelido": "Lazio",
           "rating_name": "Lazio",
           "pos": 1,
-          "pts": 32,
-          "jogos": 12,
-          "rating": 1583.1,
-          "p_titulo": 0.447,
-          "p_g4": 0.926,
+          "pts": 35,
+          "jogos": 13,
+          "rating": 1592.2,
+          "p_titulo": 0.539,
+          "p_g4": 0.963,
           "p_zona": 0
         },
         {
           "team": "AS Roma",
           "apelido": "AS Roma",
           "rating_name": "AS Roma",
-          "pos": 2,
+          "pos": 3,
           "pts": 30,
           "jogos": 12,
           "rating": 1575.8,
-          "p_titulo": 0.241,
-          "p_g4": 0.854,
+          "p_titulo": 0.181,
+          "p_g4": 0.836,
           "p_zona": 0
         },
         {
           "team": "Internazionale",
           "apelido": "Inter Milan",
           "rating_name": "Internazionale",
-          "pos": 3,
-          "pts": 29,
-          "jogos": 12,
-          "rating": 1566.7,
-          "p_titulo": 0.167,
-          "p_g4": 0.803,
+          "pos": 2,
+          "pts": 32,
+          "jogos": 13,
+          "rating": 1572.8,
+          "p_titulo": 0.18,
+          "p_g4": 0.846,
           "p_zona": 0
         },
         {
@@ -819,8 +819,8 @@
           "pts": 27,
           "jogos": 12,
           "rating": 1561.8,
-          "p_titulo": 0.09,
-          "p_g4": 0.657,
+          "p_titulo": 0.057,
+          "p_g4": 0.617,
           "p_zona": 0
         },
         {
@@ -831,33 +831,33 @@
           "pts": 26,
           "jogos": 12,
           "rating": 1554.4,
-          "p_titulo": 0.048,
-          "p_g4": 0.502,
+          "p_titulo": 0.037,
+          "p_g4": 0.483,
           "p_zona": 0
         },
         {
           "team": "Juventus",
           "apelido": "Juventus",
           "rating_name": "Juventus",
-          "pos": 6,
+          "pos": 7,
           "pts": 21,
           "jogos": 12,
           "rating": 1524.4,
-          "p_titulo": 0.004,
-          "p_g4": 0.11,
+          "p_titulo": 0.003,
+          "p_g4": 0.104,
           "p_zona": 0
         },
         {
           "team": "Frosinone",
           "apelido": "Frosinone",
           "rating_name": "Frosinone",
-          "pos": 7,
-          "pts": 20,
-          "jogos": 12,
-          "rating": 1515.7,
-          "p_titulo": 0.001,
-          "p_g4": 0.069,
-          "p_zona": 0.001
+          "pos": 6,
+          "pts": 23,
+          "jogos": 13,
+          "rating": 1521.9,
+          "p_titulo": 0.002,
+          "p_g4": 0.09,
+          "p_zona": 0
         },
         {
           "team": "Napoli",
@@ -868,8 +868,8 @@
           "jogos": 12,
           "rating": 1510.4,
           "p_titulo": 0.001,
-          "p_g4": 0.033,
-          "p_zona": 0.003
+          "p_g4": 0.028,
+          "p_zona": 0.002
         },
         {
           "team": "Bologna",
@@ -880,32 +880,32 @@
           "jogos": 13,
           "rating": 1512.7,
           "p_titulo": 0,
-          "p_g4": 0.02,
-          "p_zona": 0.003
-        },
-        {
-          "team": "Genoa",
-          "apelido": "Genoa",
-          "rating_name": "Genoa",
-          "pos": 10,
-          "pts": 16,
-          "jogos": 12,
-          "rating": 1492.8,
-          "p_titulo": 0,
-          "p_g4": 0.007,
-          "p_zona": 0.013
+          "p_g4": 0.018,
+          "p_zona": 0.002
         },
         {
           "team": "Cagliari",
           "apelido": "Cagliari",
           "rating_name": "Cagliari",
-          "pos": 11,
+          "pos": 10,
           "pts": 16,
           "jogos": 12,
           "rating": 1495.2,
           "p_titulo": 0,
-          "p_g4": 0.009,
-          "p_zona": 0.012
+          "p_g4": 0.008,
+          "p_zona": 0.014
+        },
+        {
+          "team": "Genoa",
+          "apelido": "Genoa",
+          "rating_name": "Genoa",
+          "pos": 11,
+          "pts": 16,
+          "jogos": 13,
+          "rating": 1486.7,
+          "p_titulo": 0,
+          "p_g4": 0.003,
+          "p_zona": 0.022
         },
         {
           "team": "Atalanta",
@@ -916,8 +916,8 @@
           "jogos": 12,
           "rating": 1486.8,
           "p_titulo": 0,
-          "p_g4": 0.005,
-          "p_zona": 0.025
+          "p_g4": 0.003,
+          "p_zona": 0.021
         },
         {
           "team": "Torino",
@@ -925,11 +925,11 @@
           "rating_name": "Torino",
           "pos": 13,
           "pts": 14,
-          "jogos": 12,
-          "rating": 1480.9,
+          "jogos": 13,
+          "rating": 1471.9,
           "p_titulo": 0,
-          "p_g4": 0.003,
-          "p_zona": 0.055
+          "p_g4": 0,
+          "p_zona": 0.081
         },
         {
           "team": "Monza",
@@ -941,7 +941,7 @@
           "rating": 1457.1,
           "p_titulo": 0,
           "p_g4": 0,
-          "p_zona": 0.276
+          "p_zona": 0.268
         },
         {
           "team": "Lecce",
@@ -953,7 +953,7 @@
           "rating": 1458.8,
           "p_titulo": 0,
           "p_g4": 0,
-          "p_zona": 0.214
+          "p_zona": 0.193
         },
         {
           "team": "Fiorentina",
@@ -965,31 +965,31 @@
           "rating": 1456.5,
           "p_titulo": 0,
           "p_g4": 0,
-          "p_zona": 0.291
-        },
-        {
-          "team": "Parma",
-          "apelido": "Parma",
-          "rating_name": "Parma",
-          "pos": 17,
-          "pts": 8,
-          "jogos": 12,
-          "rating": 1447.3,
-          "p_titulo": 0,
-          "p_g4": 0,
-          "p_zona": 0.451
+          "p_zona": 0.253
         },
         {
           "team": "Sassuolo",
           "apelido": "Sassuolo",
           "rating_name": "Sassuolo",
-          "pos": 18,
+          "pos": 17,
           "pts": 8,
           "jogos": 12,
           "rating": 1445.8,
           "p_titulo": 0,
           "p_g4": 0,
-          "p_zona": 0.407
+          "p_zona": 0.377
+        },
+        {
+          "team": "Parma",
+          "apelido": "Parma",
+          "rating_name": "Parma",
+          "pos": 18,
+          "pts": 8,
+          "jogos": 13,
+          "rating": 1441.1,
+          "p_titulo": 0,
+          "p_g4": 0,
+          "p_zona": 0.545
         },
         {
           "team": "Venezia",
@@ -1001,7 +1001,7 @@
           "rating": 1434.7,
           "p_titulo": 0,
           "p_g4": 0,
-          "p_zona": 0.621
+          "p_zona": 0.606
         },
         {
           "team": "Udinese",
@@ -1013,7 +1013,7 @@
           "rating": 1439.1,
           "p_titulo": 0,
           "p_g4": 0,
-          "p_zona": 0.628
+          "p_zona": 0.615
         }
       ]
     },
@@ -1021,7 +1021,7 @@
       "league_id": "BL1",
       "league_name": "Bundesliga",
       "slug": "ger.1",
-      "jogos_restantes": 35,
+      "jogos_restantes": 30,
       "rodadas_totais": 34,
       "rodadas_publicadas": 14,
       "rodadas_aproximadas": 20,
@@ -1036,8 +1036,8 @@
           "pts": 24,
           "jogos": 10,
           "rating": 1560.8,
-          "p_titulo": 0.383,
-          "p_g4": 0.881,
+          "p_titulo": 0.417,
+          "p_g4": 0.887,
           "p_zona": 0
         },
         {
@@ -1045,11 +1045,11 @@
           "apelido": "Bayern",
           "rating_name": "Bayern Munich",
           "pos": 2,
-          "pts": 22,
-          "jogos": 10,
-          "rating": 1553.2,
-          "p_titulo": 0.235,
-          "p_g4": 0.777,
+          "pts": 23,
+          "jogos": 11,
+          "rating": 1553.3,
+          "p_titulo": 0.208,
+          "p_g4": 0.786,
           "p_zona": 0
         },
         {
@@ -1060,7 +1060,7 @@
           "pts": 22,
           "jogos": 10,
           "rating": 1544.6,
-          "p_titulo": 0.2,
+          "p_titulo": 0.202,
           "p_g4": 0.763,
           "p_zona": 0
         },
@@ -1072,8 +1072,8 @@
           "pts": 21,
           "jogos": 10,
           "rating": 1536.8,
-          "p_titulo": 0.102,
-          "p_g4": 0.596,
+          "p_titulo": 0.1,
+          "p_g4": 0.593,
           "p_zona": 0
         },
         {
@@ -1084,9 +1084,9 @@
           "pts": 19,
           "jogos": 10,
           "rating": 1527,
-          "p_titulo": 0.047,
-          "p_g4": 0.408,
-          "p_zona": 0
+          "p_titulo": 0.042,
+          "p_g4": 0.395,
+          "p_zona": 0.001
         },
         {
           "team": "Werder Bremen",
@@ -1096,8 +1096,8 @@
           "pts": 19,
           "jogos": 11,
           "rating": 1523.4,
-          "p_titulo": 0.023,
-          "p_g4": 0.26,
+          "p_titulo": 0.021,
+          "p_g4": 0.256,
           "p_zona": 0.001
         },
         {
@@ -1105,108 +1105,108 @@
           "apelido": "Frankfurt",
           "rating_name": "Eintracht Frankfurt",
           "pos": 7,
-          "pts": 15,
-          "jogos": 10,
-          "rating": 1511.6,
-          "p_titulo": 0.006,
-          "p_g4": 0.113,
-          "p_zona": 0.01
+          "pts": 16,
+          "jogos": 11,
+          "rating": 1513.1,
+          "p_titulo": 0.004,
+          "p_g4": 0.116,
+          "p_zona": 0.008
         },
         {
           "team": "VfB Stuttgart",
           "apelido": "Stuttgart",
           "rating_name": "VfB Stuttgart",
           "pos": 8,
-          "pts": 13,
-          "jogos": 10,
-          "rating": 1495.7,
-          "p_titulo": 0.001,
-          "p_g4": 0.05,
-          "p_zona": 0.027
-        },
-        {
-          "team": "SV Elversberg",
-          "apelido": "Elversberg",
-          "rating_name": "SV Elversberg",
-          "pos": 9,
-          "pts": 13,
-          "jogos": 10,
-          "rating": 1489.9,
+          "pts": 14,
+          "jogos": 11,
+          "rating": 1494.2,
           "p_titulo": 0.001,
           "p_g4": 0.041,
-          "p_zona": 0.028
-        },
-        {
-          "team": "FC Augsburg",
-          "apelido": "Augsburg",
-          "rating_name": "FC Augsburg",
-          "pos": 10,
-          "pts": 12,
-          "jogos": 10,
-          "rating": 1486.2,
-          "p_titulo": 0.001,
-          "p_g4": 0.023,
-          "p_zona": 0.05
-        },
-        {
-          "team": "TSG Hoffenheim",
-          "apelido": "Hoffenheim",
-          "rating_name": "TSG Hoffenheim",
-          "pos": 11,
-          "pts": 12,
-          "jogos": 10,
-          "rating": 1482.9,
-          "p_titulo": 0,
-          "p_g4": 0.025,
-          "p_zona": 0.062
-        },
-        {
-          "team": "Hamburg SV",
-          "apelido": "Hamburg",
-          "rating_name": "Hamburg SV",
-          "pos": 12,
-          "pts": 12,
-          "jogos": 10,
-          "rating": 1484.8,
-          "p_titulo": 0,
-          "p_g4": 0.029,
-          "p_zona": 0.055
-        },
-        {
-          "team": "Mainz",
-          "apelido": "Mainz",
-          "rating_name": "Mainz",
-          "pos": 13,
-          "pts": 10,
-          "jogos": 10,
-          "rating": 1470.4,
-          "p_titulo": 0,
-          "p_g4": 0.007,
-          "p_zona": 0.135
+          "p_zona": 0.029
         },
         {
           "team": "FC Cologne",
           "apelido": "Cologne",
           "rating_name": "FC Cologne",
-          "pos": 14,
-          "pts": 10,
-          "jogos": 10,
-          "rating": 1480.5,
-          "p_titulo": 0,
-          "p_g4": 0.01,
-          "p_zona": 0.122
+          "pos": 9,
+          "pts": 13,
+          "jogos": 11,
+          "rating": 1488.7,
+          "p_titulo": 0.001,
+          "p_g4": 0.022,
+          "p_zona": 0.053
         },
         {
           "team": "SC Paderborn 07",
           "apelido": "Paderborn",
           "rating_name": "SC Paderborn 07",
-          "pos": 15,
-          "pts": 10,
+          "pos": 10,
+          "pts": 13,
+          "jogos": 11,
+          "rating": 1490,
+          "p_titulo": 0.001,
+          "p_g4": 0.027,
+          "p_zona": 0.051
+        },
+        {
+          "team": "Hamburg SV",
+          "apelido": "Hamburg",
+          "rating_name": "Hamburg SV",
+          "pos": 13,
+          "pts": 13,
+          "jogos": 11,
+          "rating": 1484.8,
+          "p_titulo": 0.001,
+          "p_g4": 0.024,
+          "p_zona": 0.063
+        },
+        {
+          "team": "FC Augsburg",
+          "apelido": "Augsburg",
+          "rating_name": "FC Augsburg",
+          "pos": 14,
+          "pts": 12,
           "jogos": 10,
-          "rating": 1482.5,
+          "rating": 1486.2,
+          "p_titulo": 0.001,
+          "p_g4": 0.023,
+          "p_zona": 0.047
+        },
+        {
+          "team": "TSG Hoffenheim",
+          "apelido": "Hoffenheim",
+          "rating_name": "TSG Hoffenheim",
+          "pos": 15,
+          "pts": 12,
+          "jogos": 10,
+          "rating": 1482.9,
+          "p_titulo": 0.001,
+          "p_g4": 0.023,
+          "p_zona": 0.068
+        },
+        {
+          "team": "Mainz",
+          "apelido": "Mainz",
+          "rating_name": "Mainz",
+          "pos": 11,
+          "pts": 13,
+          "jogos": 11,
+          "rating": 1478.2,
           "p_titulo": 0,
-          "p_g4": 0.013,
-          "p_zona": 0.113
+          "p_g4": 0.02,
+          "p_zona": 0.065
+        },
+        {
+          "team": "SV Elversberg",
+          "apelido": "Elversberg",
+          "rating_name": "SV Elversberg",
+          "pos": 12,
+          "pts": 13,
+          "jogos": 11,
+          "rating": 1481.6,
+          "p_titulo": 0,
+          "p_g4": 0.024,
+          "p_zona": 0.05
         },
         {
           "team": "Schalke 04",
@@ -1214,11 +1214,11 @@
           "rating_name": "Schalke 04",
           "pos": 16,
           "pts": 7,
-          "jogos": 10,
-          "rating": 1463.4,
+          "jogos": 11,
+          "rating": 1455.9,
           "p_titulo": 0,
-          "p_g4": 0.001,
-          "p_zona": 0.352
+          "p_g4": 0,
+          "p_zona": 0.434
         },
         {
           "team": "1. FC Union Berlin",
@@ -1226,11 +1226,11 @@
           "rating_name": "1. FC Union Berlin",
           "pos": 17,
           "pts": 7,
-          "jogos": 10,
-          "rating": 1463.1,
+          "jogos": 11,
+          "rating": 1455.2,
           "p_titulo": 0,
-          "p_g4": 0.002,
-          "p_zona": 0.325
+          "p_g4": 0,
+          "p_zona": 0.429
         },
         {
           "team": "Borussia Mönchengladbach",
@@ -1242,7 +1242,7 @@
           "rating": 1443.4,
           "p_titulo": 0,
           "p_g4": 0,
-          "p_zona": 0.718
+          "p_zona": 0.701
         }
       ]
     },
@@ -1250,7 +1250,7 @@
       "league_id": "FL1",
       "league_name": "Ligue 1",
       "slug": "fra.1",
-      "jogos_restantes": 26,
+      "jogos_restantes": 21,
       "rodadas_totais": 34,
       "rodadas_publicadas": 14,
       "rodadas_aproximadas": 20,
@@ -1262,11 +1262,11 @@
           "apelido": "PSG",
           "rating_name": "Paris Saint-Germain",
           "pos": 1,
-          "pts": 26,
-          "jogos": 11,
-          "rating": 1569,
-          "p_titulo": 0.631,
-          "p_g4": 0.935,
+          "pts": 29,
+          "jogos": 12,
+          "rating": 1575.3,
+          "p_titulo": 0.724,
+          "p_g4": 0.964,
           "p_zona": 0
         },
         {
@@ -1277,20 +1277,8 @@
           "pts": 23,
           "jogos": 12,
           "rating": 1534.1,
-          "p_titulo": 0.097,
-          "p_g4": 0.597,
-          "p_zona": 0
-        },
-        {
-          "team": "Lille",
-          "apelido": "Lille",
-          "rating_name": "Lille",
-          "pos": 4,
-          "pts": 21,
-          "jogos": 11,
-          "rating": 1531.6,
-          "p_titulo": 0.089,
-          "p_g4": 0.555,
+          "p_titulo": 0.086,
+          "p_g4": 0.598,
           "p_zona": 0
         },
         {
@@ -1301,9 +1289,9 @@
           "pts": 20,
           "jogos": 11,
           "rating": 1528.4,
-          "p_titulo": 0.064,
-          "p_g4": 0.465,
-          "p_zona": 0
+          "p_titulo": 0.047,
+          "p_g4": 0.482,
+          "p_zona": 0.001
         },
         {
           "team": "Brest",
@@ -1313,69 +1301,93 @@
           "pts": 21,
           "jogos": 12,
           "rating": 1529.9,
-          "p_titulo": 0.056,
-          "p_g4": 0.437,
+          "p_titulo": 0.043,
+          "p_g4": 0.449,
+          "p_zona": 0
+        },
+        {
+          "team": "Lille",
+          "apelido": "Lille",
+          "rating_name": "Lille",
+          "pos": 4,
+          "pts": 21,
+          "jogos": 12,
+          "rating": 1522.2,
+          "p_titulo": 0.035,
+          "p_g4": 0.384,
           "p_zona": 0.001
         },
         {
           "team": "Nice",
           "apelido": "Nice",
           "rating_name": "Nice",
-          "pos": 7,
-          "pts": 17,
-          "jogos": 11,
-          "rating": 1510.8,
-          "p_titulo": 0.015,
-          "p_g4": 0.202,
-          "p_zona": 0.005
+          "pos": 6,
+          "pts": 20,
+          "jogos": 12,
+          "rating": 1517.7,
+          "p_titulo": 0.021,
+          "p_g4": 0.284,
+          "p_zona": 0.001
         },
         {
           "team": "Marseille",
           "apelido": "Marseille",
           "rating_name": "Marseille",
-          "pos": 6,
+          "pos": 7,
           "pts": 18,
           "jogos": 11,
           "rating": 1507.8,
           "p_titulo": 0.013,
-          "p_g4": 0.198,
-          "p_zona": 0.003
+          "p_g4": 0.193,
+          "p_zona": 0.004
         },
         {
           "team": "AS Monaco",
           "apelido": "Monaco",
           "rating_name": "AS Monaco",
-          "pos": 8,
+          "pos": 9,
           "pts": 17,
           "jogos": 11,
           "rating": 1514.6,
-          "p_titulo": 0.012,
-          "p_g4": 0.189,
-          "p_zona": 0.004
+          "p_titulo": 0.011,
+          "p_g4": 0.196,
+          "p_zona": 0.003
         },
         {
           "team": "Stade Rennais",
           "apelido": "Rennes",
           "rating_name": "Stade Rennais",
-          "pos": 9,
+          "pos": 10,
           "pts": 17,
           "jogos": 11,
           "rating": 1505.2,
-          "p_titulo": 0.011,
-          "p_g4": 0.163,
+          "p_titulo": 0.008,
+          "p_g4": 0.157,
           "p_zona": 0.005
+        },
+        {
+          "team": "Lens",
+          "apelido": "Lens",
+          "rating_name": "Lens",
+          "pos": 8,
+          "pts": 17,
+          "jogos": 12,
+          "rating": 1501.6,
+          "p_titulo": 0.003,
+          "p_g4": 0.104,
+          "p_zona": 0.007
         },
         {
           "team": "Lorient",
           "apelido": "Lorient",
           "rating_name": "Lorient",
-          "pos": 10,
+          "pos": 11,
           "pts": 16,
-          "jogos": 11,
-          "rating": 1505.9,
-          "p_titulo": 0.005,
-          "p_g4": 0.107,
-          "p_zona": 0.009
+          "jogos": 12,
+          "rating": 1499.6,
+          "p_titulo": 0.003,
+          "p_g4": 0.065,
+          "p_zona": 0.015
         },
         {
           "team": "Toulouse",
@@ -1385,45 +1397,33 @@
           "pts": 14,
           "jogos": 11,
           "rating": 1503,
-          "p_titulo": 0.005,
-          "p_g4": 0.067,
-          "p_zona": 0.022
-        },
-        {
-          "team": "Lens",
-          "apelido": "Lens",
-          "rating_name": "Lens",
-          "pos": 11,
-          "pts": 14,
-          "jogos": 11,
-          "rating": 1490.6,
-          "p_titulo": 0.001,
-          "p_g4": 0.048,
-          "p_zona": 0.029
+          "p_titulo": 0.003,
+          "p_g4": 0.07,
+          "p_zona": 0.016
         },
         {
           "team": "Le Mans",
           "apelido": "Le Mans",
           "rating_name": "Le Mans",
           "pos": 13,
-          "pts": 11,
-          "jogos": 11,
-          "rating": 1485.1,
-          "p_titulo": 0.001,
-          "p_g4": 0.013,
-          "p_zona": 0.102
+          "pts": 14,
+          "jogos": 12,
+          "rating": 1494.5,
+          "p_titulo": 0,
+          "p_g4": 0.028,
+          "p_zona": 0.038
         },
         {
-          "team": "Troyes",
-          "apelido": "Troyes",
-          "rating_name": "Troyes",
+          "team": "Strasbourg",
+          "apelido": "Strasbourg",
+          "rating_name": "Strasbourg",
           "pos": 14,
-          "pts": 11,
-          "jogos": 11,
-          "rating": 1471.6,
+          "pts": 13,
+          "jogos": 12,
+          "rating": 1476.9,
           "p_titulo": 0,
-          "p_g4": 0.005,
-          "p_zona": 0.169
+          "p_g4": 0.014,
+          "p_zona": 0.074
         },
         {
           "team": "AJ Auxerre",
@@ -1435,19 +1435,19 @@
           "rating": 1475.4,
           "p_titulo": 0,
           "p_g4": 0.009,
-          "p_zona": 0.127
+          "p_zona": 0.108
         },
         {
-          "team": "Strasbourg",
-          "apelido": "Strasbourg",
-          "rating_name": "Strasbourg",
+          "team": "Troyes",
+          "apelido": "Troyes",
+          "rating_name": "Troyes",
           "pos": 16,
-          "pts": 10,
-          "jogos": 11,
-          "rating": 1466.3,
+          "pts": 11,
+          "jogos": 12,
+          "rating": 1464.6,
           "p_titulo": 0,
-          "p_g4": 0.007,
-          "p_zona": 0.217
+          "p_g4": 0.003,
+          "p_zona": 0.207
         },
         {
           "team": "Angers",
@@ -1455,11 +1455,11 @@
           "rating_name": "Angers",
           "pos": 17,
           "pts": 8,
-          "jogos": 11,
-          "rating": 1452.8,
+          "jogos": 12,
+          "rating": 1441.9,
           "p_titulo": 0,
-          "p_g4": 0.002,
-          "p_zona": 0.399
+          "p_g4": 0,
+          "p_zona": 0.565
         },
         {
           "team": "Le Havre AC",
@@ -1467,11 +1467,11 @@
           "rating_name": "Le Havre AC",
           "pos": 18,
           "pts": 2,
-          "jogos": 11,
-          "rating": 1418,
+          "jogos": 12,
+          "rating": 1407.4,
           "p_titulo": 0,
           "p_g4": 0,
-          "p_zona": 0.907
+          "p_zona": 0.954
         }
       ]
     },
@@ -1479,7 +1479,7 @@
       "league_id": "PPL",
       "league_name": "Primeira Liga",
       "slug": "por.1",
-      "jogos_restantes": 42,
+      "jogos_restantes": 38,
       "rodadas_totais": 34,
       "rodadas_publicadas": 16,
       "rodadas_aproximadas": 18,
@@ -1494,7 +1494,7 @@
           "pts": 33,
           "jogos": 11,
           "rating": 1596.6,
-          "p_titulo": 0.76,
+          "p_titulo": 0.757,
           "p_g4": 0.995,
           "p_zona": 0
         },
@@ -1506,8 +1506,8 @@
           "pts": 28,
           "jogos": 11,
           "rating": 1573,
-          "p_titulo": 0.189,
-          "p_g4": 0.943,
+          "p_titulo": 0.186,
+          "p_g4": 0.948,
           "p_zona": 0
         },
         {
@@ -1518,8 +1518,8 @@
           "pts": 24,
           "jogos": 11,
           "rating": 1549.3,
-          "p_titulo": 0.033,
-          "p_g4": 0.689,
+          "p_titulo": 0.03,
+          "p_g4": 0.694,
           "p_zona": 0
         },
         {
@@ -1527,11 +1527,11 @@
           "apelido": "Santa Clara",
           "rating_name": "Santa Clara",
           "pos": 4,
-          "pts": 21,
-          "jogos": 11,
-          "rating": 1530.3,
-          "p_titulo": 0.01,
-          "p_g4": 0.432,
+          "pts": 24,
+          "jogos": 12,
+          "rating": 1541.2,
+          "p_titulo": 0.021,
+          "p_g4": 0.64,
           "p_zona": 0
         },
         {
@@ -1539,23 +1539,11 @@
           "apelido": "Arouca",
           "rating_name": "Arouca",
           "pos": 5,
-          "pts": 20,
-          "jogos": 11,
-          "rating": 1527.4,
-          "p_titulo": 0.003,
-          "p_g4": 0.28,
-          "p_zona": 0
-        },
-        {
-          "team": "Académico de Viseu",
-          "apelido": "Académico",
-          "rating_name": "Académico de Viseu",
-          "pos": 6,
-          "pts": 20,
-          "jogos": 11,
-          "rating": 1529.3,
-          "p_titulo": 0.003,
-          "p_g4": 0.326,
+          "pts": 21,
+          "jogos": 12,
+          "rating": 1523.3,
+          "p_titulo": 0.002,
+          "p_g4": 0.221,
           "p_zona": 0
         },
         {
@@ -1571,6 +1559,18 @@
           "p_zona": 0.001
         },
         {
+          "team": "Académico de Viseu",
+          "apelido": "Académico",
+          "rating_name": "Académico de Viseu",
+          "pos": 6,
+          "pts": 20,
+          "jogos": 12,
+          "rating": 1516,
+          "p_titulo": 0,
+          "p_g4": 0.164,
+          "p_zona": 0.001
+        },
+        {
           "team": "Braga",
           "apelido": "Braga",
           "rating_name": "Braga",
@@ -1579,80 +1579,80 @@
           "jogos": 11,
           "rating": 1507.8,
           "p_titulo": 0,
-          "p_g4": 0.085,
+          "p_g4": 0.09,
           "p_zona": 0.002
-        },
-        {
-          "team": "Moreirense",
-          "apelido": "Moreirense",
-          "rating_name": "Moreirense",
-          "pos": 9,
-          "pts": 14,
-          "jogos": 11,
-          "rating": 1493.5,
-          "p_titulo": 0,
-          "p_g4": 0.028,
-          "p_zona": 0.013
-        },
-        {
-          "team": "FC Famalicao",
-          "apelido": "FC Famalicao",
-          "rating_name": "FC Famalicao",
-          "pos": 10,
-          "pts": 13,
-          "jogos": 11,
-          "rating": 1496.3,
-          "p_titulo": 0,
-          "p_g4": 0.015,
-          "p_zona": 0.021
-        },
-        {
-          "team": "C.D. Nacional",
-          "apelido": "Nacional",
-          "rating_name": "C.D. Nacional",
-          "pos": 11,
-          "pts": 13,
-          "jogos": 12,
-          "rating": 1476,
-          "p_titulo": 0,
-          "p_g4": 0.003,
-          "p_zona": 0.057
         },
         {
           "team": "Alverca",
           "apelido": "Alverca",
           "rating_name": "Alverca",
-          "pos": 12,
-          "pts": 12,
-          "jogos": 11,
-          "rating": 1482.2,
+          "pos": 9,
+          "pts": 15,
+          "jogos": 12,
+          "rating": 1495.4,
           "p_titulo": 0,
-          "p_g4": 0.009,
-          "p_zona": 0.039
+          "p_g4": 0.024,
+          "p_zona": 0.013
+        },
+        {
+          "team": "Moreirense",
+          "apelido": "Moreirense",
+          "rating_name": "Moreirense",
+          "pos": 10,
+          "pts": 14,
+          "jogos": 12,
+          "rating": 1482.6,
+          "p_titulo": 0,
+          "p_g4": 0.01,
+          "p_zona": 0.029
+        },
+        {
+          "team": "FC Famalicao",
+          "apelido": "FC Famalicao",
+          "rating_name": "FC Famalicao",
+          "pos": 11,
+          "pts": 13,
+          "jogos": 11,
+          "rating": 1496.3,
+          "p_titulo": 0,
+          "p_g4": 0.015,
+          "p_zona": 0.024
+        },
+        {
+          "team": "C.D. Nacional",
+          "apelido": "Nacional",
+          "rating_name": "C.D. Nacional",
+          "pos": 12,
+          "pts": 13,
+          "jogos": 12,
+          "rating": 1476,
+          "p_titulo": 0,
+          "p_g4": 0.005,
+          "p_zona": 0.055
         },
         {
           "team": "Estrela",
           "apelido": "Estrela",
           "rating_name": "Estrela",
           "pos": 13,
-          "pts": 10,
-          "jogos": 11,
-          "rating": 1467.5,
+          "pts": 11,
+          "jogos": 12,
+          "rating": 1469.4,
           "p_titulo": 0,
-          "p_g4": 0.002,
-          "p_zona": 0.128
+          "p_g4": 0.001,
+          "p_zona": 0.123
         },
         {
           "team": "Vitória de Guimaraes",
           "apelido": "Vitória ",
           "rating_name": "Vitória de Guimaraes",
           "pos": 14,
-          "pts": 9,
-          "jogos": 11,
-          "rating": 1466.5,
+          "pts": 10,
+          "jogos": 12,
+          "rating": 1464.5,
           "p_titulo": 0,
-          "p_g4": 0.002,
-          "p_zona": 0.132
+          "p_g4": 0.001,
+          "p_zona": 0.158
         },
         {
           "team": "Maritimo",
@@ -1664,7 +1664,7 @@
           "rating": 1450.3,
           "p_titulo": 0,
           "p_g4": 0,
-          "p_zona": 0.265
+          "p_zona": 0.286
         },
         {
           "team": "Casa Pia",
@@ -1676,19 +1676,19 @@
           "rating": 1462,
           "p_titulo": 0,
           "p_g4": 0.001,
-          "p_zona": 0.196
+          "p_zona": 0.205
         },
         {
           "team": "Rio Ave",
           "apelido": "Rio Ave",
           "rating_name": "Rio Ave",
           "pos": 17,
-          "pts": 7,
-          "jogos": 11,
-          "rating": 1445,
+          "pts": 8,
+          "jogos": 12,
+          "rating": 1449.1,
           "p_titulo": 0,
           "p_g4": 0,
-          "p_zona": 0.402
+          "p_zona": 0.352
         },
         {
           "team": "Estoril",
@@ -1700,7 +1700,7 @@
           "rating": 1429.3,
           "p_titulo": 0,
           "p_g4": 0,
-          "p_zona": 0.742
+          "p_zona": 0.75
         }
       ]
     },
@@ -1708,7 +1708,7 @@
       "league_id": "DED",
       "league_name": "Eredivisie",
       "slug": "ned.1",
-      "jogos_restantes": 34,
+      "jogos_restantes": 30,
       "rodadas_totais": 34,
       "rodadas_publicadas": 17,
       "rodadas_aproximadas": 17,
@@ -1720,11 +1720,11 @@
           "apelido": "PSV",
           "rating_name": "PSV Eindhoven",
           "pos": 1,
-          "pts": 29,
-          "jogos": 13,
-          "rating": 1561.2,
-          "p_titulo": 0.383,
-          "p_g4": 0.853,
+          "pts": 32,
+          "jogos": 14,
+          "rating": 1567.5,
+          "p_titulo": 0.458,
+          "p_g4": 0.903,
           "p_zona": 0
         },
         {
@@ -1735,8 +1735,8 @@
           "pts": 28,
           "jogos": 13,
           "rating": 1560.5,
-          "p_titulo": 0.255,
-          "p_g4": 0.778,
+          "p_titulo": 0.221,
+          "p_g4": 0.772,
           "p_zona": 0
         },
         {
@@ -1747,8 +1747,8 @@
           "pts": 27,
           "jogos": 13,
           "rating": 1549.5,
-          "p_titulo": 0.115,
-          "p_g4": 0.61,
+          "p_titulo": 0.099,
+          "p_g4": 0.613,
           "p_zona": 0
         },
         {
@@ -1759,8 +1759,8 @@
           "pts": 26,
           "jogos": 13,
           "rating": 1541.5,
-          "p_titulo": 0.097,
-          "p_g4": 0.535,
+          "p_titulo": 0.082,
+          "p_g4": 0.532,
           "p_zona": 0
         },
         {
@@ -1771,8 +1771,8 @@
           "pts": 25,
           "jogos": 13,
           "rating": 1539,
-          "p_titulo": 0.065,
-          "p_g4": 0.436,
+          "p_titulo": 0.063,
+          "p_g4": 0.438,
           "p_zona": 0
         },
         {
@@ -1783,8 +1783,8 @@
           "pts": 24,
           "jogos": 13,
           "rating": 1537.7,
-          "p_titulo": 0.046,
-          "p_g4": 0.378,
+          "p_titulo": 0.039,
+          "p_g4": 0.37,
           "p_zona": 0
         },
         {
@@ -1795,8 +1795,8 @@
           "pts": 23,
           "jogos": 13,
           "rating": 1537.4,
-          "p_titulo": 0.039,
-          "p_g4": 0.344,
+          "p_titulo": 0.038,
+          "p_g4": 0.326,
           "p_zona": 0
         },
         {
@@ -1804,11 +1804,11 @@
           "apelido": "Cambuur",
           "rating_name": "SC Cambuur",
           "pos": 8,
-          "pts": 18,
-          "jogos": 13,
-          "rating": 1502.8,
-          "p_titulo": 0.001,
-          "p_g4": 0.034,
+          "pts": 19,
+          "jogos": 14,
+          "rating": 1499.8,
+          "p_titulo": 0,
+          "p_g4": 0.021,
           "p_zona": 0.005
         },
         {
@@ -1817,71 +1817,71 @@
           "rating_name": "Go Ahead Eagles",
           "pos": 9,
           "pts": 17,
-          "jogos": 13,
-          "rating": 1495.7,
-          "p_titulo": 0,
-          "p_g4": 0.014,
-          "p_zona": 0.013
-        },
-        {
-          "team": "FC Groningen",
-          "apelido": "FC Groningen",
-          "rating_name": "FC Groningen",
-          "pos": 10,
-          "pts": 16,
           "jogos": 14,
-          "rating": 1473.8,
+          "rating": 1489.5,
           "p_titulo": 0,
-          "p_g4": 0.003,
-          "p_zona": 0.05
-        },
-        {
-          "team": "PEC Zwolle",
-          "apelido": "PEC Zwolle",
-          "rating_name": "PEC Zwolle",
-          "pos": 11,
-          "pts": 15,
-          "jogos": 13,
-          "rating": 1486.2,
-          "p_titulo": 0,
-          "p_g4": 0.006,
-          "p_zona": 0.03
-        },
-        {
-          "team": "NEC Nijmegen",
-          "apelido": "NEC",
-          "rating_name": "NEC Nijmegen",
-          "pos": 12,
-          "pts": 14,
-          "jogos": 13,
-          "rating": 1482.7,
-          "p_titulo": 0,
-          "p_g4": 0.004,
-          "p_zona": 0.047
+          "p_g4": 0.008,
+          "p_zona": 0.02
         },
         {
           "team": "Excelsior",
           "apelido": "Excelsior",
           "rating_name": "Excelsior",
+          "pos": 10,
+          "pts": 17,
+          "jogos": 14,
+          "rating": 1482.1,
+          "p_titulo": 0,
+          "p_g4": 0.005,
+          "p_zona": 0.023
+        },
+        {
+          "team": "FC Groningen",
+          "apelido": "FC Groningen",
+          "rating_name": "FC Groningen",
+          "pos": 11,
+          "pts": 16,
+          "jogos": 14,
+          "rating": 1473.8,
+          "p_titulo": 0,
+          "p_g4": 0.003,
+          "p_zona": 0.038
+        },
+        {
+          "team": "PEC Zwolle",
+          "apelido": "PEC Zwolle",
+          "rating_name": "PEC Zwolle",
+          "pos": 12,
+          "pts": 15,
+          "jogos": 13,
+          "rating": 1486.2,
+          "p_titulo": 0,
+          "p_g4": 0.005,
+          "p_zona": 0.028
+        },
+        {
+          "team": "NEC Nijmegen",
+          "apelido": "NEC",
+          "rating_name": "NEC Nijmegen",
           "pos": 13,
           "pts": 14,
           "jogos": 13,
-          "rating": 1474.7,
+          "rating": 1482.7,
           "p_titulo": 0,
-          "p_g4": 0.003,
-          "p_zona": 0.052
+          "p_g4": 0.002,
+          "p_zona": 0.042
         },
         {
           "team": "Sparta Rotterdam",
           "apelido": "Sparta",
           "rating_name": "Sparta Rotterdam",
           "pos": 14,
-          "pts": 12,
-          "jogos": 13,
-          "rating": 1463.2,
+          "pts": 13,
+          "jogos": 14,
+          "rating": 1466.3,
           "p_titulo": 0,
           "p_g4": 0,
-          "p_zona": 0.165
+          "p_zona": 0.121
         },
         {
           "team": "FC Utrecht",
@@ -1892,8 +1892,8 @@
           "jogos": 13,
           "rating": 1462.8,
           "p_titulo": 0,
-          "p_g4": 0.001,
-          "p_zona": 0.166
+          "p_g4": 0,
+          "p_zona": 0.145
         },
         {
           "team": "Telstar",
@@ -1901,11 +1901,11 @@
           "rating_name": "Telstar",
           "pos": 16,
           "pts": 10,
-          "jogos": 13,
-          "rating": 1455.6,
+          "jogos": 14,
+          "rating": 1448.1,
           "p_titulo": 0,
           "p_g4": 0,
-          "p_zona": 0.273
+          "p_zona": 0.37
         },
         {
           "team": "ADO Den Haag",
@@ -1917,7 +1917,7 @@
           "rating": 1454.4,
           "p_titulo": 0,
           "p_g4": 0,
-          "p_zona": 0.328
+          "p_zona": 0.325
         },
         {
           "team": "Willem II",
@@ -1929,7 +1929,7 @@
           "rating": 1421.2,
           "p_titulo": 0,
           "p_g4": 0,
-          "p_zona": 0.872
+          "p_zona": 0.882
         }
       ]
     }

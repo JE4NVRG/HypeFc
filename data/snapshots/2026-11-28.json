@@ -44,193 +44,193 @@
       "league_id": "PD",
       "home": "Real Betis",
       "away": "Rayo Vallecano",
-      "score_home": null,
-      "score_away": null,
-      "outcome": null
+      "score_home": 0,
+      "score_away": 1,
+      "outcome": "away"
     },
     {
       "league_id": "PD",
       "home": "Málaga",
       "away": "Athletic Club",
-      "score_home": null,
-      "score_away": null,
-      "outcome": null
+      "score_home": 3,
+      "score_away": 4,
+      "outcome": "away"
     },
     {
       "league_id": "PD",
       "home": "Elche",
       "away": "Atlético Madrid",
-      "score_home": null,
-      "score_away": null,
-      "outcome": null
+      "score_home": 2,
+      "score_away": 3,
+      "outcome": "away"
     },
     {
       "league_id": "PD",
       "home": "Real Madrid",
       "away": "Alavés",
-      "score_home": null,
-      "score_away": null,
-      "outcome": null
+      "score_home": 1,
+      "score_away": 2,
+      "outcome": "away"
     },
     {
       "league_id": "SA",
       "home": "Frosinone",
       "away": "Parma",
-      "score_home": null,
-      "score_away": null,
-      "outcome": null
+      "score_home": 3,
+      "score_away": 0,
+      "outcome": "home"
     },
     {
       "league_id": "SA",
       "home": "Torino",
       "away": "Lazio",
-      "score_home": null,
-      "score_away": null,
-      "outcome": null
+      "score_home": 1,
+      "score_away": 2,
+      "outcome": "away"
     },
     {
       "league_id": "SA",
       "home": "Internazionale",
       "away": "Genoa",
-      "score_home": null,
-      "score_away": null,
-      "outcome": null
+      "score_home": 4,
+      "score_away": 0,
+      "outcome": "home"
     },
     {
       "league_id": "BL1",
       "home": "FC Cologne",
       "away": "SV Elversberg",
-      "score_home": null,
-      "score_away": null,
-      "outcome": null
+      "score_home": 5,
+      "score_away": 0,
+      "outcome": "home"
     },
     {
       "league_id": "BL1",
       "home": "Hamburg SV",
       "away": "Bayern Munich",
-      "score_home": null,
-      "score_away": null,
-      "outcome": null
+      "score_home": 0,
+      "score_away": 0,
+      "outcome": "draw"
     },
     {
       "league_id": "BL1",
       "home": "Mainz",
       "away": "1. FC Union Berlin",
-      "score_home": null,
-      "score_away": null,
-      "outcome": null
+      "score_home": 2,
+      "score_away": 1,
+      "outcome": "home"
     },
     {
       "league_id": "BL1",
       "home": "SC Paderborn 07",
       "away": "Schalke 04",
-      "score_home": null,
-      "score_away": null,
-      "outcome": null
+      "score_home": 8,
+      "score_away": 1,
+      "outcome": "home"
     },
     {
       "league_id": "BL1",
       "home": "VfB Stuttgart",
       "away": "Eintracht Frankfurt",
-      "score_home": null,
-      "score_away": null,
-      "outcome": null
+      "score_home": 2,
+      "score_away": 2,
+      "outcome": "draw"
     },
     {
       "league_id": "FL1",
       "home": "Angers",
       "away": "Lens",
-      "score_home": null,
-      "score_away": null,
-      "outcome": null
+      "score_home": 2,
+      "score_away": 5,
+      "outcome": "away"
     },
     {
       "league_id": "FL1",
       "home": "Le Havre AC",
       "away": "Strasbourg",
-      "score_home": null,
-      "score_away": null,
-      "outcome": null
+      "score_home": 1,
+      "score_away": 3,
+      "outcome": "away"
     },
     {
       "league_id": "FL1",
       "home": "Le Mans",
       "away": "Lille",
-      "score_home": null,
-      "score_away": null,
-      "outcome": null
+      "score_home": 2,
+      "score_away": 1,
+      "outcome": "home"
     },
     {
       "league_id": "FL1",
       "home": "Nice",
       "away": "Troyes",
-      "score_home": null,
-      "score_away": null,
-      "outcome": null
+      "score_home": 4,
+      "score_away": 1,
+      "outcome": "home"
     },
     {
       "league_id": "FL1",
       "home": "Paris Saint-Germain",
       "away": "Lorient",
-      "score_home": null,
-      "score_away": null,
-      "outcome": null
+      "score_home": 2,
+      "score_away": 0,
+      "outcome": "home"
     },
     {
       "league_id": "PPL",
       "home": "Arouca",
       "away": "Rio Ave",
-      "score_home": null,
-      "score_away": null,
-      "outcome": null
+      "score_home": 0,
+      "score_away": 0,
+      "outcome": "draw"
     },
     {
       "league_id": "PPL",
       "home": "Moreirense",
       "away": "Santa Clara",
-      "score_home": null,
-      "score_away": null,
-      "outcome": null
+      "score_home": 0,
+      "score_away": 2,
+      "outcome": "away"
     },
     {
       "league_id": "PPL",
       "home": "Académico de Viseu",
       "away": "Alverca",
-      "score_home": null,
-      "score_away": null,
-      "outcome": null
+      "score_home": 1,
+      "score_away": 2,
+      "outcome": "away"
     },
     {
       "league_id": "PPL",
       "home": "Vitória de Guimaraes",
       "away": "Estrela",
-      "score_home": null,
-      "score_away": null,
-      "outcome": null
+      "score_home": 1,
+      "score_away": 1,
+      "outcome": "draw"
     },
     {
       "league_id": "DED",
       "home": "Excelsior",
       "away": "Telstar",
-      "score_home": null,
-      "score_away": null,
-      "outcome": null
+      "score_home": 1,
+      "score_away": 0,
+      "outcome": "home"
     },
     {
       "league_id": "DED",
       "home": "PSV Eindhoven",
       "away": "Go Ahead Eagles",
-      "score_home": null,
-      "score_away": null,
-      "outcome": null
+      "score_home": 4,
+      "score_away": 0,
+      "outcome": "home"
     },
     {
       "league_id": "DED",
       "home": "SC Cambuur",
       "away": "Sparta Rotterdam",
-      "score_home": null,
-      "score_away": null,
-      "outcome": null
+      "score_home": 2,
+      "score_away": 2,
+      "outcome": "draw"
     }
   ],
   "cards": [
@@ -249,10 +249,10 @@
       ],
       "pos": 2,
       "opp_pos": 9,
-      "outcome": null,
-      "score_home": null,
-      "score_away": null,
-      "hit": null
+      "outcome": "away",
+      "score_home": 1,
+      "score_away": 2,
+      "hit": false
     },
     {
       "league_id": "PD",
@@ -269,10 +269,10 @@
       ],
       "pos": 3,
       "opp_pos": 19,
-      "outcome": null,
-      "score_home": null,
-      "score_away": null,
-      "hit": null
+      "outcome": "away",
+      "score_home": 2,
+      "score_away": 3,
+      "hit": true
     },
     {
       "league_id": "SA",
@@ -289,10 +289,10 @@
       ],
       "pos": 1,
       "opp_pos": 13,
-      "outcome": null,
-      "score_home": null,
-      "score_away": null,
-      "hit": null
+      "outcome": "away",
+      "score_home": 1,
+      "score_away": 2,
+      "hit": true
     },
     {
       "league_id": "SA",
@@ -309,10 +309,10 @@
       ],
       "pos": 3,
       "opp_pos": 10,
-      "outcome": null,
-      "score_home": null,
-      "score_away": null,
-      "hit": null
+      "outcome": "home",
+      "score_home": 4,
+      "score_away": 0,
+      "hit": true
     },
     {
       "league_id": "BL1",
@@ -329,10 +329,10 @@
       ],
       "pos": 2,
       "opp_pos": 12,
-      "outcome": null,
-      "score_home": null,
-      "score_away": null,
-      "hit": null
+      "outcome": "draw",
+      "score_home": 0,
+      "score_away": 0,
+      "hit": false
     },
     {
       "league_id": "FL1",
@@ -349,10 +349,10 @@
       ],
       "pos": 1,
       "opp_pos": 10,
-      "outcome": null,
-      "score_home": null,
-      "score_away": null,
-      "hit": null
+      "outcome": "home",
+      "score_home": 2,
+      "score_away": 0,
+      "hit": true
     },
     {
       "league_id": "PPL",
@@ -368,10 +368,10 @@
       ],
       "pos": 6,
       "opp_pos": 12,
-      "outcome": null,
-      "score_home": null,
-      "score_away": null,
-      "hit": null
+      "outcome": "away",
+      "score_home": 1,
+      "score_away": 2,
+      "hit": false
     },
     {
       "league_id": "DED",
@@ -388,10 +388,10 @@
       ],
       "pos": 1,
       "opp_pos": 9,
-      "outcome": null,
-      "score_home": null,
-      "score_away": null,
-      "hit": null
+      "outcome": "home",
+      "score_home": 4,
+      "score_away": 0,
+      "hit": true
     }
   ]
 }

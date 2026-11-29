@@ -29,10 +29,10 @@
       "rating_away": 1515.8,
       "jogos_home": 36,
       "jogos_away": 36,
-      "score_home": null,
-      "score_away": null,
-      "outcome": null,
-      "settled_at": null
+      "score_home": 1,
+      "score_away": 2,
+      "outcome": "away",
+      "settled_at": "2026-11-29T12:03:13.307Z"
     },
     {
       "league_id": "PL",
@@ -50,10 +50,10 @@
       "rating_away": 1472.5,
       "jogos_home": 11,
       "jogos_away": 11,
-      "score_home": null,
-      "score_away": null,
-      "outcome": null,
-      "settled_at": null
+      "score_home": 3,
+      "score_away": 0,
+      "outcome": "home",
+      "settled_at": "2026-11-29T12:03:13.308Z"
     },
     {
       "league_id": "PL",
@@ -71,10 +71,10 @@
       "rating_away": 1516,
       "jogos_home": 11,
       "jogos_away": 11,
-      "score_home": null,
-      "score_away": null,
-      "outcome": null,
-      "settled_at": null
+      "score_home": 0,
+      "score_away": 4,
+      "outcome": "away",
+      "settled_at": "2026-11-29T12:03:13.308Z"
     },
     {
       "league_id": "PL",
@@ -92,10 +92,10 @@
       "rating_away": 1500.8,
       "jogos_home": 11,
       "jogos_away": 11,
-      "score_home": null,
-      "score_away": null,
-      "outcome": null,
-      "settled_at": null
+      "score_home": 2,
+      "score_away": 2,
+      "outcome": "draw",
+      "settled_at": "2026-11-29T12:03:13.308Z"
     },
     {
       "league_id": "PD",
@@ -113,10 +113,10 @@
       "rating_away": 1472.2,
       "jogos_home": 13,
       "jogos_away": 12,
-      "score_home": null,
-      "score_away": null,
-      "outcome": null,
-      "settled_at": null
+      "score_home": 0,
+      "score_away": 1,
+      "outcome": "away",
+      "settled_at": "2026-11-29T12:03:13.308Z"
     },
     {
       "league_id": "PD",
@@ -134,10 +134,10 @@
       "rating_away": 1494.7,
       "jogos_home": 13,
       "jogos_away": 12,
-      "score_home": null,
-      "score_away": null,
-      "outcome": null,
-      "settled_at": null
+      "score_home": 3,
+      "score_away": 4,
+      "outcome": "away",
+      "settled_at": "2026-11-29T12:03:13.308Z"
     },
     {
       "league_id": "PD",
@@ -155,10 +155,10 @@
       "rating_away": 1571.8,
       "jogos_home": 13,
       "jogos_away": 13,
-      "score_home": null,
-      "score_away": null,
-      "outcome": null,
-      "settled_at": null
+      "score_home": 2,
+      "score_away": 3,
+      "outcome": "away",
+      "settled_at": "2026-11-29T12:03:13.308Z"
     },
     {
       "league_id": "PD",
@@ -176,10 +176,10 @@
       "rating_away": 1488.4,
       "jogos_home": 13,
       "jogos_away": 13,
-      "score_home": null,
-      "score_away": null,
-      "outcome": null,
-      "settled_at": null
+      "score_home": 1,
+      "score_away": 2,
+      "outcome": "away",
+      "settled_at": "2026-11-29T12:03:13.308Z"
     },
     {
       "league_id": "SA",
@@ -197,10 +197,10 @@
       "rating_away": 1447.3,
       "jogos_home": 12,
       "jogos_away": 12,
-      "score_home": null,
-      "score_away": null,
-      "outcome": null,
-      "settled_at": null
+      "score_home": 3,
+      "score_away": 0,
+      "outcome": "home",
+      "settled_at": "2026-11-29T12:03:13.308Z"
     },
     {
       "league_id": "SA",
@@ -218,10 +218,10 @@
       "rating_away": 1583.1,
       "jogos_home": 12,
       "jogos_away": 12,
-      "score_home": null,
-      "score_away": null,
-      "outcome": null,
-      "settled_at": null
+      "score_home": 1,
+      "score_away": 2,
+      "outcome": "away",
+      "settled_at": "2026-11-29T12:03:13.308Z"
     },
     {
       "league_id": "SA",
@@ -239,10 +239,10 @@
       "rating_away": 1492.8,
       "jogos_home": 12,
       "jogos_away": 12,
-      "score_home": null,
-      "score_away": null,
-      "outcome": null,
-      "settled_at": null
+      "score_home": 4,
+      "score_away": 0,
+      "outcome": "home",
+      "settled_at": "2026-11-29T12:03:13.308Z"
     },
     {
       "league_id": "BL1",
@@ -260,10 +260,10 @@
       "rating_away": 1489.9,
       "jogos_home": 10,
       "jogos_away": 10,
-      "score_home": null,
-      "score_away": null,
-      "outcome": null,
-      "settled_at": null
+      "score_home": 5,
+      "score_away": 0,
+      "outcome": "home",
+      "settled_at": "2026-11-29T12:03:13.308Z"
     },
     {
       "league_id": "BL1",
@@ -281,10 +281,10 @@
       "rating_away": 1553.2,
       "jogos_home": 10,
       "jogos_away": 10,
-      "score_home": null,
-      "score_away": null,
-      "outcome": null,
-      "settled_at": null
+      "score_home": 0,
+      "score_away": 0,
+      "outcome": "draw",
+      "settled_at": "2026-11-29T12:03:13.308Z"
     },
     {
       "league_id": "BL1",
@@ -302,10 +302,10 @@
       "rating_away": 1463.1,
       "jogos_home": 10,
       "jogos_away": 10,
-      "score_home": null,
-      "score_away": null,
-      "outcome": null,
-      "settled_at": null
+      "score_home": 2,
+      "score_away": 1,
+      "outcome": "home",
+      "settled_at": "2026-11-29T12:03:13.308Z"
     },
     {
       "league_id": "BL1",
@@ -323,10 +323,10 @@
       "rating_away": 1463.4,
       "jogos_home": 10,
       "jogos_away": 10,
-      "score_home": null,
-      "score_away": null,
-      "outcome": null,
-      "settled_at": null
+      "score_home": 8,
+      "score_away": 1,
+      "outcome": "home",
+      "settled_at": "2026-11-29T12:03:13.308Z"
     },
     {
       "league_id": "BL1",
@@ -344,10 +344,10 @@
       "rating_away": 1511.6,
       "jogos_home": 10,
       "jogos_away": 10,
-      "score_home": null,
-      "score_away": null,
-      "outcome": null,
-      "settled_at": null
+      "score_home": 2,
+      "score_away": 2,
+      "outcome": "draw",
+      "settled_at": "2026-11-29T12:03:13.308Z"
     },
     {
       "league_id": "FL1",
@@ -365,10 +365,10 @@
       "rating_away": 1490.6,
       "jogos_home": 11,
       "jogos_away": 11,
-      "score_home": null,
-      "score_away": null,
-      "outcome": null,
-      "settled_at": null
+      "score_home": 2,
+      "score_away": 5,
+      "outcome": "away",
+      "settled_at": "2026-11-29T12:03:13.308Z"
     },
     {
       "league_id": "FL1",
@@ -386,10 +386,10 @@
       "rating_away": 1466.3,
       "jogos_home": 11,
       "jogos_away": 11,
-      "score_home": null,
-      "score_away": null,
-      "outcome": null,
-      "settled_at": null
+      "score_home": 1,
+      "score_away": 3,
+      "outcome": "away",
+      "settled_at": "2026-11-29T12:03:13.308Z"
     },
     {
       "league_id": "FL1",
@@ -407,10 +407,10 @@
       "rating_away": 1531.6,
       "jogos_home": 11,
       "jogos_away": 11,
-      "score_home": null,
-      "score_away": null,
-      "outcome": null,
-      "settled_at": null
+      "score_home": 2,
+      "score_away": 1,
+      "outcome": "home",
+      "settled_at": "2026-11-29T12:03:13.308Z"
     },
     {
       "league_id": "FL1",
@@ -428,10 +428,10 @@
       "rating_away": 1471.6,
       "jogos_home": 11,
       "jogos_away": 11,
-      "score_home": null,
-      "score_away": null,
-      "outcome": null,
-      "settled_at": null
+      "score_home": 4,
+      "score_away": 1,
+      "outcome": "home",
+      "settled_at": "2026-11-29T12:03:13.308Z"
     },
     {
       "league_id": "FL1",
@@ -449,10 +449,10 @@
       "rating_away": 1505.9,
       "jogos_home": 11,
       "jogos_away": 11,
-      "score_home": null,
-      "score_away": null,
-      "outcome": null,
-      "settled_at": null
+      "score_home": 2,
+      "score_away": 0,
+      "outcome": "home",
+      "settled_at": "2026-11-29T12:03:13.308Z"
     },
     {
       "league_id": "PPL",
@@ -470,10 +470,10 @@
       "rating_away": 1445,
       "jogos_home": 11,
       "jogos_away": 11,
-      "score_home": null,
-      "score_away": null,
-      "outcome": null,
-      "settled_at": null
+      "score_home": 0,
+      "score_away": 0,
+      "outcome": "draw",
+      "settled_at": "2026-11-29T12:03:13.308Z"
     },
     {
       "league_id": "PPL",
@@ -491,10 +491,10 @@
       "rating_away": 1530.3,
       "jogos_home": 11,
       "jogos_away": 11,
-      "score_home": null,
-      "score_away": null,
-      "outcome": null,
-      "settled_at": null
+      "score_home": 0,
+      "score_away": 2,
+      "outcome": "away",
+      "settled_at": "2026-11-29T12:03:13.308Z"
     },
     {
       "league_id": "PPL",
@@ -512,10 +512,10 @@
       "rating_away": 1482.2,
       "jogos_home": 11,
       "jogos_away": 11,
-      "score_home": null,
-      "score_away": null,
-      "outcome": null,
-      "settled_at": null
+      "score_home": 1,
+      "score_away": 2,
+      "outcome": "away",
+      "settled_at": "2026-11-29T12:03:13.308Z"
     },
     {
       "league_id": "PPL",
@@ -533,10 +533,10 @@
       "rating_away": 1467.5,
       "jogos_home": 11,
       "jogos_away": 11,
-      "score_home": null,
-      "score_away": null,
-      "outcome": null,
-      "settled_at": null
+      "score_home": 1,
+      "score_away": 1,
+      "outcome": "draw",
+      "settled_at": "2026-11-29T12:03:13.308Z"
     },
     {
       "league_id": "DED",
@@ -554,10 +554,10 @@
       "rating_away": 1455.6,
       "jogos_home": 13,
       "jogos_away": 13,
-      "score_home": null,
-      "score_away": null,
-      "outcome": null,
-      "settled_at": null
+      "score_home": 1,
+      "score_away": 0,
+      "outcome": "home",
+      "settled_at": "2026-11-29T12:03:13.308Z"
     },
     {
       "league_id": "DED",
@@ -575,10 +575,10 @@
       "rating_away": 1495.7,
       "jogos_home": 13,
       "jogos_away": 13,
-      "score_home": null,
-      "score_away": null,
-      "outcome": null,
-      "settled_at": null
+      "score_home": 4,
+      "score_away": 0,
+      "outcome": "home",
+      "settled_at": "2026-11-29T12:03:13.308Z"
     },
     {
       "league_id": "DED",
@@ -596,10 +596,10 @@
       "rating_away": 1463.2,
       "jogos_home": 13,
       "jogos_away": 13,
-      "score_home": null,
-      "score_away": null,
-      "outcome": null,
-      "settled_at": null
+      "score_home": 2,
+      "score_away": 2,
+      "outcome": "draw",
+      "settled_at": "2026-11-29T12:03:13.308Z"
     }
   ]
 }

@@ -1,0 +1,710 @@
+{
+  "date": "2026-11-29",
+  "mode": "live",
+  "issued_at": "2026-11-29T12:03:04.888Z",
+  "model": {
+    "name": "elo+poisson",
+    "k": 20,
+    "home_advantage": 70
+  },
+  "gate": "os dois times com >= 5 jogos na temporada",
+  "seasons": [
+    2026
+  ],
+  "leagues": 8,
+  "matches": [
+    {
+      "league_id": "BSA",
+      "league_name": "Brasileirao",
+      "home": "Coritiba",
+      "away": "Flamengo",
+      "kickoff": "2026-11-29T19:00Z",
+      "prob": {
+        "home": 0.2348833961977506,
+        "draw": 0.2496147403121254,
+        "away": 0.515501863490124
+      },
+      "favorito": "away",
+      "rating_home": 1470,
+      "rating_away": 1640.2,
+      "jogos_home": 36,
+      "jogos_away": 36,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "BSA",
+      "league_name": "Brasileirao",
+      "home": "Vitória",
+      "away": "Santos",
+      "kickoff": "2026-11-29T19:00Z",
+      "prob": {
+        "home": 0.4036097988617703,
+        "draw": 0.263028705824455,
+        "away": 0.33336149531377474
+      },
+      "favorito": "home",
+      "rating_home": 1472,
+      "rating_away": 1517.6,
+      "jogos_home": 36,
+      "jogos_away": 36,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "BSA",
+      "league_name": "Brasileirao",
+      "home": "Corinthians",
+      "away": "Grêmio",
+      "kickoff": "2026-11-29T21:30Z",
+      "prob": {
+        "home": 0.45799146029827115,
+        "draw": 0.25843398913871135,
+        "away": 0.28357455056301745
+      },
+      "favorito": "home",
+      "rating_home": 1464.7,
+      "rating_away": 1473.5,
+      "jogos_home": 36,
+      "jogos_away": 36,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "BSA",
+      "league_name": "Brasileirao",
+      "home": "Internacional",
+      "away": "Red Bull Bragantino",
+      "kickoff": "2026-11-29T21:30Z",
+      "prob": {
+        "home": 0.3953563298916145,
+        "draw": 0.2633890721184001,
+        "away": 0.34125459798998536
+      },
+      "favorito": "home",
+      "rating_home": 1450.3,
+      "rating_away": 1501.5,
+      "jogos_home": 36,
+      "jogos_away": 36,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "BSA",
+      "league_name": "Brasileirao",
+      "home": "Mirassol",
+      "away": "Athletico-PR",
+      "kickoff": "2026-11-29T21:30Z",
+      "prob": {
+        "home": 0.3942705775955453,
+        "draw": 0.263429626566544,
+        "away": 0.34229979583791065
+      },
+      "favorito": "home",
+      "rating_home": 1474.1,
+      "rating_away": 1526.1,
+      "jogos_home": 36,
+      "jogos_away": 36,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "BSA",
+      "league_name": "Brasileirao",
+      "home": "Atlético-MG",
+      "away": "Vasco da Gama",
+      "kickoff": "2026-11-29T22:30Z",
+      "prob": {
+        "home": 0.49907073680331054,
+        "draw": 0.2525338686657127,
+        "away": 0.24839539453097678
+      },
+      "favorito": "home",
+      "rating_home": 1515.9,
+      "rating_away": 1496.9,
+      "jogos_home": 36,
+      "jogos_away": 36,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "PL",
+      "league_name": "Premier League",
+      "home": "Everton",
+      "away": "Liverpool",
+      "kickoff": "2026-11-29T12:00Z",
+      "prob": {
+        "home": 0.43335035259411314,
+        "draw": 0.2609838736258916,
+        "away": 0.3056657737799953
+      },
+      "favorito": "home",
+      "rating_home": 1509.7,
+      "rating_away": 1535.1,
+      "jogos_home": 11,
+      "jogos_away": 11,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "PL",
+      "league_name": "Premier League",
+      "home": "Brighton & Hove Albion",
+      "away": "Newcastle United",
+      "kickoff": "2026-11-29T14:05Z",
+      "prob": {
+        "home": 0.5434121023838374,
+        "draw": 0.24394333092433199,
+        "away": 0.2126445666918305
+      },
+      "favorito": "home",
+      "rating_home": 1538.3,
+      "rating_away": 1488.9,
+      "jogos_home": 11,
+      "jogos_away": 11,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "PL",
+      "league_name": "Premier League",
+      "home": "Crystal Palace",
+      "away": "Hull City",
+      "kickoff": "2026-11-29T14:05Z",
+      "prob": {
+        "home": 0.39495860810716077,
+        "draw": 0.2634041135175984,
+        "away": 0.3416372783752408
+      },
+      "favorito": "home",
+      "rating_home": 1446.9,
+      "rating_away": 1498.3,
+      "jogos_home": 11,
+      "jogos_away": 11,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "PL",
+      "league_name": "Premier League",
+      "home": "Fulham",
+      "away": "AFC Bournemouth",
+      "kickoff": "2026-11-29T14:05Z",
+      "prob": {
+        "home": 0.4231166882773422,
+        "draw": 0.26181728092156076,
+        "away": 0.315066030801097
+      },
+      "favorito": "home",
+      "rating_home": 1487.6,
+      "rating_away": 1519.9,
+      "jogos_home": 11,
+      "jogos_away": 11,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "PL",
+      "league_name": "Premier League",
+      "home": "Sunderland",
+      "away": "Tottenham Hotspur",
+      "kickoff": "2026-11-29T14:05Z",
+      "prob": {
+        "home": 0.4248222867545327,
+        "draw": 0.2616877284977041,
+        "away": 0.31348998474776324
+      },
+      "favorito": "home",
+      "rating_home": 1468.9,
+      "rating_away": 1500.1,
+      "jogos_home": 11,
+      "jogos_away": 11,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "PL",
+      "league_name": "Premier League",
+      "home": "Arsenal",
+      "away": "Manchester City",
+      "kickoff": "2026-11-29T16:30Z",
+      "prob": {
+        "home": 0.5376595330472969,
+        "draw": 0.24518495094616644,
+        "away": 0.21715551600653674
+      },
+      "favorito": "home",
+      "rating_home": 1571.9,
+      "rating_away": 1526.5,
+      "jogos_home": 11,
+      "jogos_away": 11,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "PD",
+      "league_name": "La Liga",
+      "home": "Valencia",
+      "away": "Osasuna",
+      "kickoff": "2026-11-29T13:00Z",
+      "prob": {
+        "home": 0.4557902138443426,
+        "draw": 0.2586925102596294,
+        "away": 0.285517275896028
+      },
+      "favorito": "home",
+      "rating_home": 1469.6,
+      "rating_away": 1479.8,
+      "jogos_home": 13,
+      "jogos_away": 13,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "PD",
+      "league_name": "La Liga",
+      "home": "Deportivo",
+      "away": "Barcelona",
+      "kickoff": "2026-11-29T15:15Z",
+      "prob": {
+        "home": 0.32155343419446225,
+        "draw": 0.26230801860082087,
+        "away": 0.41613854720471694
+      },
+      "favorito": "away",
+      "rating_home": 1490.7,
+      "rating_away": 1593.6,
+      "jogos_home": 13,
+      "jogos_away": 13,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "PD",
+      "league_name": "La Liga",
+      "home": "Celta Vigo",
+      "away": "Villarreal",
+      "kickoff": "2026-11-29T17:30Z",
+      "prob": {
+        "home": 0.4641641447780916,
+        "draw": 0.2576773338207323,
+        "away": 0.278158521401176
+      },
+      "favorito": "home",
+      "rating_home": 1481,
+      "rating_away": 1485.6,
+      "jogos_home": 13,
+      "jogos_away": 13,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "PD",
+      "league_name": "La Liga",
+      "home": "Real Sociedad",
+      "away": "Sevilla",
+      "kickoff": "2026-11-29T20:00Z",
+      "prob": {
+        "home": 0.48927001304056894,
+        "draw": 0.25412458353964923,
+        "away": 0.25660540341978194
+      },
+      "favorito": "home",
+      "rating_home": 1517.2,
+      "rating_away": 1504.9,
+      "jogos_home": 13,
+      "jogos_away": 13,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "SA",
+      "league_name": "Serie A",
+      "home": "Udinese",
+      "away": "Fiorentina",
+      "kickoff": "2026-11-29T11:30Z",
+      "prob": {
+        "home": 0.44514847548423075,
+        "draw": 0.25985773800779643,
+        "away": 0.2949937865079728
+      },
+      "favorito": "home",
+      "rating_home": 1439.1,
+      "rating_away": 1456.5,
+      "jogos_home": 12,
+      "jogos_away": 12,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "SA",
+      "league_name": "Serie A",
+      "home": "Sassuolo",
+      "away": "Napoli",
+      "kickoff": "2026-11-29T14:00Z",
+      "prob": {
+        "home": 0.37585695398500407,
+        "draw": 0.2638704588634007,
+        "away": 0.3602725871515952
+      },
+      "favorito": "home",
+      "rating_home": 1445.8,
+      "rating_away": 1510.4,
+      "jogos_home": 12,
+      "jogos_away": 12,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "SA",
+      "league_name": "Serie A",
+      "home": "AS Roma",
+      "away": "Monza",
+      "kickoff": "2026-11-29T17:00Z",
+      "prob": {
+        "home": 0.6386710816098273,
+        "draw": 0.21800968262506434,
+        "away": 0.1433192357651083
+      },
+      "favorito": "home",
+      "rating_home": 1575.8,
+      "rating_away": 1457.1,
+      "jogos_home": 12,
+      "jogos_away": 12,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "SA",
+      "league_name": "Serie A",
+      "home": "Como",
+      "away": "Juventus",
+      "kickoff": "2026-11-29T19:45Z",
+      "prob": {
+        "home": 0.5153306984196386,
+        "draw": 0.2496467649304696,
+        "away": 0.23502253664989167
+      },
+      "favorito": "home",
+      "rating_home": 1554.4,
+      "rating_away": 1524.4,
+      "jogos_home": 12,
+      "jogos_away": 12,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "BL1",
+      "league_name": "Bundesliga",
+      "home": "SC Freiburg",
+      "away": "RB Leipzig",
+      "kickoff": "2026-11-29T14:30Z",
+      "prob": {
+        "home": 0.4826377801875103,
+        "draw": 0.2551365464233912,
+        "away": 0.2622256733890986
+      },
+      "favorito": "home",
+      "rating_home": 1544.6,
+      "rating_away": 1536.8,
+      "jogos_home": 10,
+      "jogos_away": 10,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "BL1",
+      "league_name": "Bundesliga",
+      "home": "TSG Hoffenheim",
+      "away": "FC Augsburg",
+      "kickoff": "2026-11-29T16:30Z",
+      "prob": {
+        "home": 0.4661081178251157,
+        "draw": 0.25742940030129746,
+        "away": 0.27646248187358696
+      },
+      "favorito": "home",
+      "rating_home": 1482.9,
+      "rating_away": 1486.2,
+      "jogos_home": 10,
+      "jogos_away": 10,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "BL1",
+      "league_name": "Bundesliga",
+      "home": "Borussia Dortmund",
+      "away": "Bayer Leverkusen",
+      "kickoff": "2026-11-29T18:30Z",
+      "prob": {
+        "home": 0.5208360392650703,
+        "draw": 0.24859978692277632,
+        "away": 0.2305641738121534
+      },
+      "favorito": "home",
+      "rating_home": 1560.8,
+      "rating_away": 1527,
+      "jogos_home": 10,
+      "jogos_away": 10,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "FL1",
+      "league_name": "Ligue 1",
+      "home": "AJ Auxerre",
+      "away": "Marseille",
+      "kickoff": "2026-11-29T14:00Z",
+      "prob": {
+        "home": 0.42297804796648264,
+        "draw": 0.261827646425008,
+        "away": 0.3151943056085093
+      },
+      "favorito": "home",
+      "rating_home": 1475.4,
+      "rating_away": 1507.8,
+      "jogos_home": 11,
+      "jogos_away": 11,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "FL1",
+      "league_name": "Ligue 1",
+      "home": "Toulouse",
+      "away": "Stade Rennais",
+      "kickoff": "2026-11-29T16:15Z",
+      "prob": {
+        "home": 0.4677810615753497,
+        "draw": 0.2572123525247245,
+        "away": 0.27500658589992577
+      },
+      "favorito": "home",
+      "rating_home": 1503,
+      "rating_away": 1505.2,
+      "jogos_home": 11,
+      "jogos_away": 11,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "FL1",
+      "league_name": "Ligue 1",
+      "home": "Lyon",
+      "away": "AS Monaco",
+      "kickoff": "2026-11-29T19:45Z",
+      "prob": {
+        "home": 0.49140494737825596,
+        "draw": 0.2537877252800348,
+        "away": 0.25480732734170924
+      },
+      "favorito": "home",
+      "rating_home": 1528.4,
+      "rating_away": 1514.6,
+      "jogos_home": 11,
+      "jogos_away": 11,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "PPL",
+      "league_name": "Primeira Liga",
+      "home": "Gil Vicente",
+      "away": "Estoril",
+      "kickoff": "2026-11-29T18:00Z",
+      "prob": {
+        "home": 0.5984973389595193,
+        "draw": 0.23017376037940315,
+        "away": 0.17132890066107756
+      },
+      "favorito": "home",
+      "rating_home": 1517.9,
+      "rating_away": 1429.3,
+      "jogos_home": 11,
+      "jogos_away": 10,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "PPL",
+      "league_name": "Primeira Liga",
+      "home": "FC Porto",
+      "away": "Sporting CP",
+      "kickoff": "2026-11-29T20:30Z",
+      "prob": {
+        "home": 0.5403758764408513,
+        "draw": 0.24460333802904904,
+        "away": 0.21502078553009957
+      },
+      "favorito": "home",
+      "rating_home": 1596.6,
+      "rating_away": 1549.3,
+      "jogos_home": 11,
+      "jogos_away": 11,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "DED",
+      "league_name": "Eredivisie",
+      "home": "ADO Den Haag",
+      "away": "FC Utrecht",
+      "kickoff": "2026-11-29T11:15Z",
+      "prob": {
+        "home": 0.458618993015141,
+        "draw": 0.25835919793656753,
+        "away": 0.2830218090482915
+      },
+      "favorito": "home",
+      "rating_home": 1454.4,
+      "rating_away": 1462.8,
+      "jogos_home": 13,
+      "jogos_away": 13,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "DED",
+      "league_name": "Eredivisie",
+      "home": "Feyenoord Rotterdam",
+      "away": "Ajax Amsterdam",
+      "kickoff": "2026-11-29T13:30Z",
+      "prob": {
+        "home": 0.43920453654021574,
+        "draw": 0.2604470425695816,
+        "away": 0.30034842089020264
+      },
+      "favorito": "home",
+      "rating_home": 1539,
+      "rating_away": 1560.5,
+      "jogos_home": 13,
+      "jogos_away": 13,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "DED",
+      "league_name": "Eredivisie",
+      "home": "Fortuna Sittard",
+      "away": "Heerenveen",
+      "kickoff": "2026-11-29T13:30Z",
+      "prob": {
+        "home": 0.47059602492607927,
+        "draw": 0.2568394736133451,
+        "away": 0.27256450146057554
+      },
+      "favorito": "home",
+      "rating_home": 1537.4,
+      "rating_away": 1537.7,
+      "jogos_home": 13,
+      "jogos_away": 13,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "DED",
+      "league_name": "Eredivisie",
+      "home": "PEC Zwolle",
+      "away": "AZ Alkmaar",
+      "kickoff": "2026-11-29T15:45Z",
+      "prob": {
+        "home": 0.3894261233276842,
+        "draw": 0.26359098868293906,
+        "away": 0.3469828879893767
+      },
+      "favorito": "home",
+      "rating_home": 1486.2,
+      "rating_away": 1541.5,
+      "jogos_home": 13,
+      "jogos_away": 13,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "DED",
+      "league_name": "Eredivisie",
+      "home": "NEC Nijmegen",
+      "away": "FC Twente",
+      "kickoff": "2026-11-29T19:00Z",
+      "prob": {
+        "home": 0.37267910105676566,
+        "draw": 0.263898636249853,
+        "away": 0.36342226269338146
+      },
+      "favorito": "home",
+      "rating_home": 1482.7,
+      "rating_away": 1549.5,
+      "jogos_home": 13,
+      "jogos_away": 13,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    }
+  ]
+}
