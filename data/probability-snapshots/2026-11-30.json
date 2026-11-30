@@ -1,0 +1,122 @@
+{
+  "date": "2026-11-30",
+  "mode": "live",
+  "issued_at": "2026-11-30T12:02:30.763Z",
+  "model": {
+    "name": "elo+poisson",
+    "k": 20,
+    "home_advantage": 70
+  },
+  "gate": "os dois times com >= 5 jogos na temporada",
+  "seasons": [
+    2026
+  ],
+  "leagues": 3,
+  "matches": [
+    {
+      "league_id": "PD",
+      "league_name": "La Liga",
+      "home": "Espanyol",
+      "away": "Getafe",
+      "kickoff": "2026-11-30T20:00Z",
+      "prob": {
+        "home": 0.5002279914723045,
+        "draw": 0.25233858118373753,
+        "away": 0.24743342734395807
+      },
+      "favorito": "home",
+      "rating_home": 1485.7,
+      "rating_away": 1465.9,
+      "jogos_home": 13,
+      "jogos_away": 13,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "SA",
+      "league_name": "Serie A",
+      "home": "Lecce",
+      "away": "Atalanta",
+      "kickoff": "2026-11-30T17:30Z",
+      "prob": {
+        "home": 0.42942313884517963,
+        "draw": 0.2613195756719854,
+        "away": 0.309257285482835
+      },
+      "favorito": "home",
+      "rating_home": 1458.8,
+      "rating_away": 1486.8,
+      "jogos_home": 12,
+      "jogos_away": 12,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "SA",
+      "league_name": "Serie A",
+      "home": "Cagliari",
+      "away": "AC Milan",
+      "kickoff": "2026-11-30T19:45Z",
+      "prob": {
+        "home": 0.3730031588633259,
+        "draw": 0.2638964178840347,
+        "away": 0.36310042325263936
+      },
+      "favorito": "home",
+      "rating_home": 1495.2,
+      "rating_away": 1561.8,
+      "jogos_home": 12,
+      "jogos_away": 12,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "PPL",
+      "league_name": "Primeira Liga",
+      "home": "Benfica",
+      "away": "FC Famalicao",
+      "kickoff": "2026-11-30T20:15Z",
+      "prob": {
+        "home": 0.5820919248457037,
+        "draw": 0.23462816580562962,
+        "away": 0.18327990934866673
+      },
+      "favorito": "home",
+      "rating_home": 1573,
+      "rating_away": 1496.3,
+      "jogos_home": 11,
+      "jogos_away": 11,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "PPL",
+      "league_name": "Primeira Liga",
+      "home": "Casa Pia",
+      "away": "Braga",
+      "kickoff": "2026-11-30T20:15Z",
+      "prob": {
+        "home": 0.40338086072889884,
+        "draw": 0.2630399363396204,
+        "away": 0.3335792029314808
+      },
+      "favorito": "home",
+      "rating_home": 1462,
+      "rating_away": 1507.8,
+      "jogos_home": 11,
+      "jogos_away": 11,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    }
+  ]
+}

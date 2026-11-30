@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-11-29T12:02:24.206Z",
+  "generated_at": "2026-11-30T12:01:50.373Z",
   "cutoff": 44,
   "method": "Rodada a rodada: a tabela e reconstruida apenas com jogos anteriores a rodada (sem lookahead) e o buildHypeBoard do produto marca os times. Cards em modo replay foram reconstruidos; cards em modo live foram gravados antes do jogo.",
-  "snapshots": 300,
-  "completed_rounds": 299,
-  "cards_total": 1633,
-  "cards_settled": 1617,
-  "cards_pending": 16,
-  "live_cards": 231,
+  "snapshots": 301,
+  "completed_rounds": 300,
+  "cards_total": 1635,
+  "cards_settled": 1633,
+  "cards_pending": 2,
+  "live_cards": 233,
   "replay_cards": 1402,
   "flagged": {
-    "n": 1617,
-    "wins": 882,
-    "rate": 0.545
+    "n": 1633,
+    "wins": 888,
+    "rate": 0.544
   },
   "baseline": {
-    "n": 3720,
-    "home_rate": 0.424,
-    "away_rate": 0.306,
-    "draw_rate": 0.244,
-    "expected_for_flagged": 0.362
+    "n": 3725,
+    "home_rate": 0.425,
+    "away_rate": 0.309,
+    "draw_rate": 0.246,
+    "expected_for_flagged": 0.365
   },
-  "lift_pp": 18.3,
+  "lift_pp": 17.9,
   "anchor": {
     "n": 3236,
     "wins": 1578,
@@ -30,65 +30,71 @@
     "away_rate": 0.419,
     "expected_for_flagged": 0.486
   },
-  "anchor_lift_pp": 5.9,
+  "anchor_lift_pp": 5.8,
   "by_venue": [
     {
       "key": "fora",
-      "n": 840,
-      "wins": 395,
-      "rate": 0.47
+      "n": 848,
+      "wins": 398,
+      "rate": 0.469
     },
     {
       "key": "casa",
-      "n": 777,
-      "wins": 487,
-      "rate": 0.627
+      "n": 785,
+      "wins": 490,
+      "rate": 0.624
     }
   ],
   "by_band": [
     {
       "key": "40-54",
-      "n": 761,
-      "wins": 366,
+      "n": 765,
+      "wins": 368,
       "rate": 0.481
     },
     {
       "key": "55+",
-      "n": 856,
-      "wins": 516,
-      "rate": 0.603
+      "n": 868,
+      "wins": 520,
+      "rate": 0.599
     }
   ],
   "by_league": [
     {
       "key": "SA",
-      "n": 224,
-      "wins": 125,
-      "rate": 0.558
+      "n": 226,
+      "wins": 127,
+      "rate": 0.562
     },
     {
       "key": "BSA",
-      "n": 220,
+      "n": 221,
       "wins": 105,
-      "rate": 0.477
+      "rate": 0.475
     },
     {
       "key": "PD",
-      "n": 208,
-      "wins": 129,
-      "rate": 0.62
+      "n": 209,
+      "wins": 130,
+      "rate": 0.622
     },
     {
       "key": "PL",
-      "n": 201,
+      "n": 204,
       "wins": 100,
-      "rate": 0.498
+      "rate": 0.49
     },
     {
       "key": "PPL",
-      "n": 197,
-      "wins": 119,
-      "rate": 0.604
+      "n": 199,
+      "wins": 120,
+      "rate": 0.603
+    },
+    {
+      "key": "DED",
+      "n": 194,
+      "wins": 101,
+      "rate": 0.521
     },
     {
       "key": "FL1",
@@ -97,199 +103,513 @@
       "rate": 0.547
     },
     {
-      "key": "DED",
-      "n": 190,
-      "wins": 99,
-      "rate": 0.521
-    },
-    {
       "key": "BL1",
-      "n": 185,
+      "n": 188,
       "wins": 100,
-      "rate": 0.541
+      "rate": 0.532
     }
   ],
   "by_round": [
-    {
-      "key": "2026-10-26",
-      "n": 5,
-      "wins": 3,
-      "rate": null,
-      "expected": 0.376,
-      "lift_pp": 22.4
-    },
     {
       "key": "2026-10-27",
       "n": 3,
       "wins": 3,
       "rate": null,
-      "expected": 0.345,
-      "lift_pp": 65.5
+      "expected": 0.348,
+      "lift_pp": 65.2
     },
     {
       "key": "2026-10-28",
       "n": 4,
       "wins": 1,
       "rate": null,
-      "expected": 0.365,
-      "lift_pp": -11.5
+      "expected": 0.367,
+      "lift_pp": -11.7
     },
     {
       "key": "2026-10-29",
       "n": 3,
       "wins": 2,
       "rate": null,
-      "expected": 0.345,
-      "lift_pp": 32.2
+      "expected": 0.348,
+      "lift_pp": 31.9
     },
     {
       "key": "2026-10-30",
       "n": 4,
       "wins": 3,
       "rate": null,
-      "expected": 0.335,
-      "lift_pp": 41.5
+      "expected": 0.338,
+      "lift_pp": 41.2
     },
     {
       "key": "2026-10-31",
       "n": 16,
       "wins": 10,
       "rate": null,
-      "expected": 0.372,
-      "lift_pp": 25.3
+      "expected": 0.374,
+      "lift_pp": 25.1
     },
     {
       "key": "2026-11-01",
       "n": 9,
       "wins": 8,
       "rate": null,
-      "expected": 0.358,
-      "lift_pp": 53.1
+      "expected": 0.361,
+      "lift_pp": 52.8
     },
     {
       "key": "2026-11-02",
       "n": 1,
       "wins": 1,
       "rate": null,
-      "expected": 0.424,
-      "lift_pp": 57.6
+      "expected": 0.425,
+      "lift_pp": 57.5
     },
     {
       "key": "2026-11-04",
       "n": 1,
       "wins": 1,
       "rate": null,
-      "expected": 0.424,
-      "lift_pp": 57.6
+      "expected": 0.425,
+      "lift_pp": 57.5
     },
     {
       "key": "2026-11-05",
       "n": 2,
       "wins": 2,
       "rate": null,
-      "expected": 0.424,
-      "lift_pp": 57.6
+      "expected": 0.425,
+      "lift_pp": 57.5
     },
     {
       "key": "2026-11-06",
       "n": 1,
       "wins": 0,
       "rate": null,
-      "expected": 0.306,
-      "lift_pp": -30.6
+      "expected": 0.309,
+      "lift_pp": -30.9
     },
     {
       "key": "2026-11-07",
       "n": 11,
       "wins": 8,
       "rate": null,
-      "expected": 0.37,
-      "lift_pp": 35.7
+      "expected": 0.372,
+      "lift_pp": 35.5
     },
     {
       "key": "2026-11-08",
       "n": 18,
       "wins": 10,
       "rate": null,
-      "expected": 0.345,
-      "lift_pp": 21.1
+      "expected": 0.348,
+      "lift_pp": 20.8
     },
     {
       "key": "2026-11-18",
       "n": 3,
       "wins": 2,
       "rate": null,
-      "expected": 0.384,
-      "lift_pp": 28.2
+      "expected": 0.386,
+      "lift_pp": 28
     },
     {
       "key": "2026-11-20",
       "n": 1,
       "wins": 0,
       "rate": null,
-      "expected": 0.424,
-      "lift_pp": -42.4
+      "expected": 0.425,
+      "lift_pp": -42.5
     },
     {
       "key": "2026-11-21",
       "n": 17,
       "wins": 11,
       "rate": null,
-      "expected": 0.354,
-      "lift_pp": 29.3
+      "expected": 0.357,
+      "lift_pp": 29
     },
     {
       "key": "2026-11-22",
       "n": 12,
       "wins": 7,
       "rate": null,
-      "expected": 0.374,
-      "lift_pp": 20.9
+      "expected": 0.377,
+      "lift_pp": 20.7
     },
     {
       "key": "2026-11-24",
       "n": 1,
       "wins": 0,
       "rate": null,
-      "expected": 0.306,
-      "lift_pp": -30.6
+      "expected": 0.309,
+      "lift_pp": -30.9
     },
     {
       "key": "2026-11-27",
       "n": 5,
       "wins": 2,
       "rate": null,
-      "expected": 0.376,
-      "lift_pp": 2.4
+      "expected": 0.379,
+      "lift_pp": 2.1
     },
     {
       "key": "2026-11-28",
       "n": 8,
       "wins": 5,
       "rate": null,
-      "expected": 0.379,
-      "lift_pp": 24.6
+      "expected": 0.382,
+      "lift_pp": 24.3
+    },
+    {
+      "key": "2026-11-29",
+      "n": 16,
+      "wins": 6,
+      "rate": null,
+      "expected": 0.367,
+      "lift_pp": 0.8
     }
   ],
   "by_edge": [
     {
       "key": "marcado MELHOR colocado",
-      "n": 1422,
-      "wins": 823,
-      "rate": 0.579,
-      "expected": 0.362,
-      "lift_pp": 21.7
+      "n": 1435,
+      "wins": 829,
+      "rate": 0.578,
+      "expected": 0.364,
+      "lift_pp": 21.4
     },
     {
       "key": "marcado PIOR colocado",
-      "n": 195,
+      "n": 198,
       "wins": 59,
-      "rate": 0.303,
-      "expected": 0.366,
-      "lift_pp": -6.3
+      "rate": 0.298,
+      "expected": 0.368,
+      "lift_pp": -7
     }
   ],
   "recent": [
+    {
+      "league_id": "DED",
+      "league_name": "Eredivisie",
+      "home": "NEC Nijmegen",
+      "away": "FC Twente",
+      "team": "FC Twente",
+      "venue": "away",
+      "score": 54,
+      "flags": [
+        "Boa forma",
+        "Top 3",
+        "Saldo alto"
+      ],
+      "pos": 3,
+      "opp_pos": 13,
+      "outcome": "away",
+      "score_home": 0,
+      "score_away": 1,
+      "hit": true
+    },
+    {
+      "league_id": "DED",
+      "league_name": "Eredivisie",
+      "home": "Fortuna Sittard",
+      "away": "Heerenveen",
+      "team": "Heerenveen",
+      "venue": "away",
+      "score": 55,
+      "flags": [
+        "Forma 5V",
+        "Zona alta",
+        "Saldo alto"
+      ],
+      "pos": 6,
+      "opp_pos": 7,
+      "outcome": "away",
+      "score_home": 1,
+      "score_away": 2,
+      "hit": true
+    },
+    {
+      "league_id": "DED",
+      "league_name": "Eredivisie",
+      "home": "Feyenoord Rotterdam",
+      "away": "Ajax Amsterdam",
+      "team": "Feyenoord Rotterdam",
+      "venue": "home",
+      "score": 55,
+      "flags": [
+        "Clássico",
+        "Zona alta",
+        "Saldo alto"
+      ],
+      "pos": 5,
+      "opp_pos": 2,
+      "outcome": "draw",
+      "score_home": 1,
+      "score_away": 1,
+      "hit": false
+    },
+    {
+      "league_id": "DED",
+      "league_name": "Eredivisie",
+      "home": "Feyenoord Rotterdam",
+      "away": "Ajax Amsterdam",
+      "team": "Ajax Amsterdam",
+      "venue": "away",
+      "score": 83,
+      "flags": [
+        "Clássico",
+        "Forma 4V",
+        "Top 3"
+      ],
+      "pos": 2,
+      "opp_pos": 5,
+      "outcome": "draw",
+      "score_home": 1,
+      "score_away": 1,
+      "hit": false
+    },
+    {
+      "league_id": "PPL",
+      "league_name": "Primeira Liga",
+      "home": "FC Porto",
+      "away": "Sporting CP",
+      "team": "Sporting CP",
+      "venue": "away",
+      "score": 72,
+      "flags": [
+        "Clássico",
+        "Boa forma",
+        "Top 3"
+      ],
+      "pos": 3,
+      "opp_pos": 1,
+      "outcome": "home",
+      "score_home": 2,
+      "score_away": 0,
+      "hit": false
+    },
+    {
+      "league_id": "PPL",
+      "league_name": "Primeira Liga",
+      "home": "FC Porto",
+      "away": "Sporting CP",
+      "team": "FC Porto",
+      "venue": "home",
+      "score": 93,
+      "flags": [
+        "Clássico",
+        "Forma 5V",
+        "Líder"
+      ],
+      "pos": 1,
+      "opp_pos": 3,
+      "outcome": "home",
+      "score_home": 2,
+      "score_away": 0,
+      "hit": true
+    },
+    {
+      "league_id": "BL1",
+      "league_name": "Bundesliga",
+      "home": "SC Freiburg",
+      "away": "RB Leipzig",
+      "team": "SC Freiburg",
+      "venue": "home",
+      "score": 51,
+      "flags": [
+        "Boa forma",
+        "Top 3",
+        "Saldo alto"
+      ],
+      "pos": 3,
+      "opp_pos": 4,
+      "outcome": "draw",
+      "score_home": 2,
+      "score_away": 2,
+      "hit": false
+    },
+    {
+      "league_id": "BL1",
+      "league_name": "Bundesliga",
+      "home": "SC Freiburg",
+      "away": "RB Leipzig",
+      "team": "RB Leipzig",
+      "venue": "away",
+      "score": 52,
+      "flags": [
+        "Forma 4V",
+        "Zona alta",
+        "Saldo alto"
+      ],
+      "pos": 4,
+      "opp_pos": 3,
+      "outcome": "draw",
+      "score_home": 2,
+      "score_away": 2,
+      "hit": false
+    },
+    {
+      "league_id": "BL1",
+      "league_name": "Bundesliga",
+      "home": "Borussia Dortmund",
+      "away": "Bayer Leverkusen",
+      "team": "Borussia Dortmund",
+      "venue": "home",
+      "score": 67,
+      "flags": [
+        "Boa forma",
+        "Líder",
+        "Saldo alto"
+      ],
+      "pos": 1,
+      "opp_pos": 5,
+      "outcome": "away",
+      "score_home": 1,
+      "score_away": 2,
+      "hit": false
+    },
+    {
+      "league_id": "SA",
+      "league_name": "Serie A",
+      "home": "Como",
+      "away": "Juventus",
+      "team": "Como",
+      "venue": "home",
+      "score": 48,
+      "flags": [
+        "Forma 4V",
+        "Zona alta",
+        "Saldo alto"
+      ],
+      "pos": 5,
+      "opp_pos": 7,
+      "outcome": "home",
+      "score_home": 3,
+      "score_away": 0,
+      "hit": true
+    },
+    {
+      "league_id": "SA",
+      "league_name": "Serie A",
+      "home": "AS Roma",
+      "away": "Monza",
+      "team": "AS Roma",
+      "venue": "home",
+      "score": 61,
+      "flags": [
+        "Forma 4V",
+        "Top 3",
+        "Saldo alto"
+      ],
+      "pos": 3,
+      "opp_pos": 14,
+      "outcome": "home",
+      "score_home": 4,
+      "score_away": 0,
+      "hit": true
+    },
+    {
+      "league_id": "PD",
+      "league_name": "La Liga",
+      "home": "Deportivo",
+      "away": "Barcelona",
+      "team": "Barcelona",
+      "venue": "away",
+      "score": 68,
+      "flags": [
+        "Forma 4V",
+        "Líder",
+        "Saldo alto"
+      ],
+      "pos": 1,
+      "opp_pos": 12,
+      "outcome": "away",
+      "score_home": 1,
+      "score_away": 5,
+      "hit": true
+    },
+    {
+      "league_id": "PL",
+      "league_name": "Premier League",
+      "home": "Brighton & Hove Albion",
+      "away": "Newcastle United",
+      "team": "Brighton & Hove Albion",
+      "venue": "home",
+      "score": 55,
+      "flags": [
+        "Boa forma",
+        "Top 3",
+        "Saldo alto"
+      ],
+      "pos": 2,
+      "opp_pos": 13,
+      "outcome": "away",
+      "score_home": 0,
+      "score_away": 1,
+      "hit": false
+    },
+    {
+      "league_id": "PL",
+      "league_name": "Premier League",
+      "home": "Everton",
+      "away": "Liverpool",
+      "team": "Liverpool",
+      "venue": "away",
+      "score": 66,
+      "flags": [
+        "Clássico",
+        "Forma 4V",
+        "Zona alta"
+      ],
+      "pos": 4,
+      "opp_pos": 9,
+      "outcome": "draw",
+      "score_home": 1,
+      "score_away": 1,
+      "hit": false
+    },
+    {
+      "league_id": "PL",
+      "league_name": "Premier League",
+      "home": "Arsenal",
+      "away": "Manchester City",
+      "team": "Arsenal",
+      "venue": "home",
+      "score": 67,
+      "flags": [
+        "Forma 4V",
+        "Líder",
+        "Saldo alto"
+      ],
+      "pos": 1,
+      "opp_pos": 3,
+      "outcome": "draw",
+      "score_home": 2,
+      "score_away": 2,
+      "hit": false
+    },
+    {
+      "league_id": "BSA",
+      "league_name": "Brasileirao",
+      "home": "Coritiba",
+      "away": "Flamengo",
+      "team": "Flamengo",
+      "venue": "away",
+      "score": 71,
+      "flags": [
+        "Forma 4V",
+        "Líder",
+        "Saldo alto"
+      ],
+      "pos": 1,
+      "opp_pos": 12,
+      "outcome": "draw",
+      "score_home": 2,
+      "score_away": 2,
+      "hit": false
+    },
     {
       "league_id": "DED",
       "league_name": "Eredivisie",
@@ -448,321 +768,6 @@
       "score_home": 1,
       "score_away": 2,
       "hit": false
-    },
-    {
-      "league_id": "FL1",
-      "league_name": "Ligue 1",
-      "home": "Brest",
-      "away": "Paris FC",
-      "team": "Brest",
-      "venue": "home",
-      "score": 44,
-      "flags": [
-        "Boa forma",
-        "Zona alta",
-        "Saldo alto"
-      ],
-      "pos": 6,
-      "opp_pos": 2,
-      "outcome": "home",
-      "score_home": 1,
-      "score_away": 0,
-      "hit": true
-    },
-    {
-      "league_id": "FL1",
-      "league_name": "Ligue 1",
-      "home": "Brest",
-      "away": "Paris FC",
-      "team": "Paris FC",
-      "venue": "away",
-      "score": 62,
-      "flags": [
-        "Forma 4V",
-        "Top 3",
-        "Saldo alto"
-      ],
-      "pos": 2,
-      "opp_pos": 6,
-      "outcome": "home",
-      "score_home": 1,
-      "score_away": 0,
-      "hit": false
-    },
-    {
-      "league_id": "BL1",
-      "league_name": "Bundesliga",
-      "home": "Werder Bremen",
-      "away": "Borussia Mönchengladbach",
-      "team": "Werder Bremen",
-      "venue": "home",
-      "score": 44,
-      "flags": [
-        "Boa forma",
-        "Zona alta",
-        "Saldo alto"
-      ],
-      "pos": 6,
-      "opp_pos": 18,
-      "outcome": "draw",
-      "score_home": 3,
-      "score_away": 3,
-      "hit": false
-    },
-    {
-      "league_id": "BSA",
-      "league_name": "Brasileirao",
-      "home": "Fluminense",
-      "away": "Cruzeiro",
-      "team": "Fluminense",
-      "venue": "home",
-      "score": 44,
-      "flags": [
-        "Forma 4V",
-        "Zona alta"
-      ],
-      "pos": 4,
-      "opp_pos": 3,
-      "outcome": "away",
-      "score_home": 0,
-      "score_away": 1,
-      "hit": false
-    },
-    {
-      "league_id": "BSA",
-      "league_name": "Brasileirao",
-      "home": "Fluminense",
-      "away": "Cruzeiro",
-      "team": "Cruzeiro",
-      "venue": "away",
-      "score": 57,
-      "flags": [
-        "Forma 5V",
-        "Top 3"
-      ],
-      "pos": 3,
-      "opp_pos": 4,
-      "outcome": "away",
-      "score_home": 0,
-      "score_away": 1,
-      "hit": true
-    },
-    {
-      "league_id": "BSA",
-      "league_name": "Brasileirao",
-      "home": "Chapecoense",
-      "away": "Palmeiras",
-      "team": "Palmeiras",
-      "venue": "away",
-      "score": 54,
-      "flags": [
-        "Top 3",
-        "Saldo alto"
-      ],
-      "pos": 2,
-      "opp_pos": 20,
-      "outcome": "home",
-      "score_home": 3,
-      "score_away": 0,
-      "hit": false
-    },
-    {
-      "league_id": "DED",
-      "league_name": "Eredivisie",
-      "home": "FC Twente",
-      "away": "Willem II",
-      "team": "FC Twente",
-      "venue": "home",
-      "score": 44,
-      "flags": [
-        "Zona alta",
-        "Saldo alto"
-      ],
-      "pos": 4,
-      "opp_pos": 18,
-      "outcome": "home",
-      "score_home": 2,
-      "score_away": 1,
-      "hit": true
-    },
-    {
-      "league_id": "DED",
-      "league_name": "Eredivisie",
-      "home": "Ajax Amsterdam",
-      "away": "ADO Den Haag",
-      "team": "Ajax Amsterdam",
-      "venue": "home",
-      "score": 57,
-      "flags": [
-        "Boa forma",
-        "Top 3",
-        "Saldo alto"
-      ],
-      "pos": 3,
-      "opp_pos": 17,
-      "outcome": "home",
-      "score_home": 3,
-      "score_away": 0,
-      "hit": true
-    },
-    {
-      "league_id": "FL1",
-      "league_name": "Ligue 1",
-      "home": "Paris FC",
-      "away": "Angers",
-      "team": "Paris FC",
-      "venue": "home",
-      "score": 47,
-      "flags": [
-        "Boa forma",
-        "Top 3",
-        "Saldo alto"
-      ],
-      "pos": 3,
-      "opp_pos": 17,
-      "outcome": "home",
-      "score_home": 4,
-      "score_away": 0,
-      "hit": true
-    },
-    {
-      "league_id": "FL1",
-      "league_name": "Ligue 1",
-      "home": "Marseille",
-      "away": "Le Mans",
-      "team": "Marseille",
-      "venue": "home",
-      "score": 55,
-      "flags": [
-        "Forma 5V",
-        "Zona alta",
-        "Saldo alto"
-      ],
-      "pos": 5,
-      "opp_pos": 16,
-      "outcome": "away",
-      "score_home": 2,
-      "score_away": 3,
-      "hit": false
-    },
-    {
-      "league_id": "SA",
-      "league_name": "Serie A",
-      "home": "AC Milan",
-      "away": "Frosinone",
-      "team": "Frosinone",
-      "venue": "away",
-      "score": 44,
-      "flags": [
-        "Boa forma",
-        "Zona alta",
-        "Saldo alto"
-      ],
-      "pos": 6,
-      "opp_pos": 5,
-      "outcome": "home",
-      "score_home": 5,
-      "score_away": 1,
-      "hit": false
-    },
-    {
-      "league_id": "SA",
-      "league_name": "Serie A",
-      "home": "AC Milan",
-      "away": "Frosinone",
-      "team": "AC Milan",
-      "venue": "home",
-      "score": 48,
-      "flags": [
-        "Forma 4V",
-        "Zona alta",
-        "Saldo alto"
-      ],
-      "pos": 5,
-      "opp_pos": 6,
-      "outcome": "home",
-      "score_home": 5,
-      "score_away": 1,
-      "hit": true
-    },
-    {
-      "league_id": "SA",
-      "league_name": "Serie A",
-      "home": "Atalanta",
-      "away": "Internazionale",
-      "team": "Internazionale",
-      "venue": "away",
-      "score": 58,
-      "flags": [
-        "Forma 4V",
-        "Top 3",
-        "Saldo alto"
-      ],
-      "pos": 3,
-      "opp_pos": 11,
-      "outcome": "draw",
-      "score_home": 4,
-      "score_away": 4,
-      "hit": false
-    },
-    {
-      "league_id": "PD",
-      "league_name": "La Liga",
-      "home": "Racing Santander",
-      "away": "Real Sociedad",
-      "team": "Real Sociedad",
-      "venue": "away",
-      "score": 44,
-      "flags": [
-        "Forma 4V",
-        "Zona alta"
-      ],
-      "pos": 5,
-      "opp_pos": 12,
-      "outcome": "home",
-      "score_home": 3,
-      "score_away": 2,
-      "hit": false
-    },
-    {
-      "league_id": "PD",
-      "league_name": "La Liga",
-      "home": "Getafe",
-      "away": "Atlético Madrid",
-      "team": "Atlético Madrid",
-      "venue": "away",
-      "score": 58,
-      "flags": [
-        "Forma 4V",
-        "Top 3",
-        "Saldo alto"
-      ],
-      "pos": 3,
-      "opp_pos": 15,
-      "outcome": "away",
-      "score_home": 0,
-      "score_away": 3,
-      "hit": true
-    },
-    {
-      "league_id": "PD",
-      "league_name": "La Liga",
-      "home": "Barcelona",
-      "away": "Villarreal",
-      "team": "Barcelona",
-      "venue": "home",
-      "score": 68,
-      "flags": [
-        "Forma 4V",
-        "Líder",
-        "Saldo alto"
-      ],
-      "pos": 1,
-      "opp_pos": 9,
-      "outcome": "home",
-      "score_home": 3,
-      "score_away": 2,
-      "hit": true
     }
   ],
   "notes": [
