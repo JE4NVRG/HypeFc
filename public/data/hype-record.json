@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-11-30T12:01:50.373Z",
+  "generated_at": "2026-12-01T12:01:34.862Z",
   "cutoff": 44,
   "method": "Rodada a rodada: a tabela e reconstruida apenas com jogos anteriores a rodada (sem lookahead) e o buildHypeBoard do produto marca os times. Cards em modo replay foram reconstruidos; cards em modo live foram gravados antes do jogo.",
   "snapshots": 301,
-  "completed_rounds": 300,
+  "completed_rounds": 301,
   "cards_total": 1635,
-  "cards_settled": 1633,
-  "cards_pending": 2,
+  "cards_settled": 1635,
+  "cards_pending": 0,
   "live_cards": 233,
   "replay_cards": 1402,
   "flagged": {
-    "n": 1633,
-    "wins": 888,
+    "n": 1635,
+    "wins": 890,
     "rate": 0.544
   },
   "baseline": {
     "n": 3725,
-    "home_rate": 0.425,
-    "away_rate": 0.309,
+    "home_rate": 0.426,
+    "away_rate": 0.31,
     "draw_rate": 0.246,
     "expected_for_flagged": 0.365
   },
@@ -34,37 +34,37 @@
   "by_venue": [
     {
       "key": "fora",
-      "n": 848,
-      "wins": 398,
-      "rate": 0.469
+      "n": 849,
+      "wins": 399,
+      "rate": 0.47
     },
     {
       "key": "casa",
-      "n": 785,
-      "wins": 490,
-      "rate": 0.624
+      "n": 786,
+      "wins": 491,
+      "rate": 0.625
     }
   ],
   "by_band": [
     {
       "key": "40-54",
-      "n": 765,
-      "wins": 368,
-      "rate": 0.481
+      "n": 766,
+      "wins": 369,
+      "rate": 0.482
     },
     {
       "key": "55+",
-      "n": 868,
-      "wins": 520,
-      "rate": 0.599
+      "n": 869,
+      "wins": 521,
+      "rate": 0.6
     }
   ],
   "by_league": [
     {
       "key": "SA",
-      "n": 226,
-      "wins": 127,
-      "rate": 0.562
+      "n": 227,
+      "wins": 128,
+      "rate": 0.564
     },
     {
       "key": "BSA",
@@ -86,9 +86,9 @@
     },
     {
       "key": "PPL",
-      "n": 199,
-      "wins": 120,
-      "rate": 0.603
+      "n": 200,
+      "wins": 121,
+      "rate": 0.605
     },
     {
       "key": "DED",
@@ -111,20 +111,12 @@
   ],
   "by_round": [
     {
-      "key": "2026-10-27",
-      "n": 3,
-      "wins": 3,
-      "rate": null,
-      "expected": 0.348,
-      "lift_pp": 65.2
-    },
-    {
       "key": "2026-10-28",
       "n": 4,
       "wins": 1,
       "rate": null,
-      "expected": 0.367,
-      "lift_pp": -11.7
+      "expected": 0.368,
+      "lift_pp": -11.8
     },
     {
       "key": "2026-10-29",
@@ -132,23 +124,23 @@
       "wins": 2,
       "rate": null,
       "expected": 0.348,
-      "lift_pp": 31.9
+      "lift_pp": 31.8
     },
     {
       "key": "2026-10-30",
       "n": 4,
       "wins": 3,
       "rate": null,
-      "expected": 0.338,
-      "lift_pp": 41.2
+      "expected": 0.339,
+      "lift_pp": 41.1
     },
     {
       "key": "2026-10-31",
       "n": 16,
       "wins": 10,
       "rate": null,
-      "expected": 0.374,
-      "lift_pp": 25.1
+      "expected": 0.375,
+      "lift_pp": 25
     },
     {
       "key": "2026-11-01",
@@ -163,40 +155,40 @@
       "n": 1,
       "wins": 1,
       "rate": null,
-      "expected": 0.425,
-      "lift_pp": 57.5
+      "expected": 0.426,
+      "lift_pp": 57.4
     },
     {
       "key": "2026-11-04",
       "n": 1,
       "wins": 1,
       "rate": null,
-      "expected": 0.425,
-      "lift_pp": 57.5
+      "expected": 0.426,
+      "lift_pp": 57.4
     },
     {
       "key": "2026-11-05",
       "n": 2,
       "wins": 2,
       "rate": null,
-      "expected": 0.425,
-      "lift_pp": 57.5
+      "expected": 0.426,
+      "lift_pp": 57.4
     },
     {
       "key": "2026-11-06",
       "n": 1,
       "wins": 0,
       "rate": null,
-      "expected": 0.309,
-      "lift_pp": -30.9
+      "expected": 0.31,
+      "lift_pp": -31
     },
     {
       "key": "2026-11-07",
       "n": 11,
       "wins": 8,
       "rate": null,
-      "expected": 0.372,
-      "lift_pp": 35.5
+      "expected": 0.373,
+      "lift_pp": 35.4
     },
     {
       "key": "2026-11-08",
@@ -204,14 +196,14 @@
       "wins": 10,
       "rate": null,
       "expected": 0.348,
-      "lift_pp": 20.8
+      "lift_pp": 20.7
     },
     {
       "key": "2026-11-18",
       "n": 3,
       "wins": 2,
       "rate": null,
-      "expected": 0.386,
+      "expected": 0.387,
       "lift_pp": 28
     },
     {
@@ -219,8 +211,8 @@
       "n": 1,
       "wins": 0,
       "rate": null,
-      "expected": 0.425,
-      "lift_pp": -42.5
+      "expected": 0.426,
+      "lift_pp": -42.6
     },
     {
       "key": "2026-11-21",
@@ -236,15 +228,15 @@
       "wins": 7,
       "rate": null,
       "expected": 0.377,
-      "lift_pp": 20.7
+      "lift_pp": 20.6
     },
     {
       "key": "2026-11-24",
       "n": 1,
       "wins": 0,
       "rate": null,
-      "expected": 0.309,
-      "lift_pp": -30.9
+      "expected": 0.31,
+      "lift_pp": -31
     },
     {
       "key": "2026-11-27",
@@ -267,29 +259,77 @@
       "n": 16,
       "wins": 6,
       "rate": null,
-      "expected": 0.367,
-      "lift_pp": 0.8
+      "expected": 0.368,
+      "lift_pp": 0.7
+    },
+    {
+      "key": "2026-11-30",
+      "n": 2,
+      "wins": 2,
+      "rate": null,
+      "expected": 0.368,
+      "lift_pp": 63.2
     }
   ],
   "by_edge": [
     {
       "key": "marcado MELHOR colocado",
-      "n": 1435,
-      "wins": 829,
+      "n": 1437,
+      "wins": 831,
       "rate": 0.578,
-      "expected": 0.364,
-      "lift_pp": 21.4
+      "expected": 0.365,
+      "lift_pp": 21.3
     },
     {
       "key": "marcado PIOR colocado",
       "n": 198,
       "wins": 59,
       "rate": 0.298,
-      "expected": 0.368,
-      "lift_pp": -7
+      "expected": 0.369,
+      "lift_pp": -7.1
     }
   ],
   "recent": [
+    {
+      "league_id": "PPL",
+      "league_name": "Primeira Liga",
+      "home": "Benfica",
+      "away": "FC Famalicao",
+      "team": "Benfica",
+      "venue": "home",
+      "score": 62,
+      "flags": [
+        "Forma 4V",
+        "Top 3",
+        "Saldo alto"
+      ],
+      "pos": 2,
+      "opp_pos": 11,
+      "outcome": "home",
+      "score_home": 4,
+      "score_away": 0,
+      "hit": true
+    },
+    {
+      "league_id": "SA",
+      "league_name": "Serie A",
+      "home": "Cagliari",
+      "away": "AC Milan",
+      "team": "AC Milan",
+      "venue": "away",
+      "score": 52,
+      "flags": [
+        "Forma 4V",
+        "Zona alta",
+        "Saldo alto"
+      ],
+      "pos": 5,
+      "opp_pos": 11,
+      "outcome": "away",
+      "score_home": 0,
+      "score_away": 1,
+      "hit": true
+    },
     {
       "league_id": "DED",
       "league_name": "Eredivisie",
@@ -728,46 +768,6 @@
       "score_home": 1,
       "score_away": 2,
       "hit": true
-    },
-    {
-      "league_id": "PD",
-      "league_name": "La Liga",
-      "home": "Elche",
-      "away": "Atlético Madrid",
-      "team": "Atlético Madrid",
-      "venue": "away",
-      "score": 58,
-      "flags": [
-        "Forma 4V",
-        "Top 3",
-        "Saldo alto"
-      ],
-      "pos": 3,
-      "opp_pos": 19,
-      "outcome": "away",
-      "score_home": 2,
-      "score_away": 3,
-      "hit": true
-    },
-    {
-      "league_id": "PD",
-      "league_name": "La Liga",
-      "home": "Real Madrid",
-      "away": "Alavés",
-      "team": "Real Madrid",
-      "venue": "home",
-      "score": 69,
-      "flags": [
-        "Forma 5V",
-        "Top 3",
-        "Saldo alto"
-      ],
-      "pos": 2,
-      "opp_pos": 9,
-      "outcome": "away",
-      "score_home": 1,
-      "score_away": 2,
-      "hit": false
     }
   ],
   "notes": [

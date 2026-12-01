@@ -29,10 +29,10 @@
       "rating_away": 1465.9,
       "jogos_home": 13,
       "jogos_away": 13,
-      "score_home": null,
-      "score_away": null,
-      "outcome": null,
-      "settled_at": null
+      "score_home": 0,
+      "score_away": 0,
+      "outcome": "draw",
+      "settled_at": "2026-12-01T12:02:10.554Z"
     },
     {
       "league_id": "SA",
@@ -50,10 +50,10 @@
       "rating_away": 1486.8,
       "jogos_home": 12,
       "jogos_away": 12,
-      "score_home": null,
-      "score_away": null,
-      "outcome": null,
-      "settled_at": null
+      "score_home": 1,
+      "score_away": 2,
+      "outcome": "away",
+      "settled_at": "2026-12-01T12:02:10.555Z"
     },
     {
       "league_id": "SA",
@@ -71,10 +71,10 @@
       "rating_away": 1561.8,
       "jogos_home": 12,
       "jogos_away": 12,
-      "score_home": null,
-      "score_away": null,
-      "outcome": null,
-      "settled_at": null
+      "score_home": 0,
+      "score_away": 1,
+      "outcome": "away",
+      "settled_at": "2026-12-01T12:02:10.555Z"
     },
     {
       "league_id": "PPL",
@@ -92,10 +92,10 @@
       "rating_away": 1496.3,
       "jogos_home": 11,
       "jogos_away": 11,
-      "score_home": null,
-      "score_away": null,
-      "outcome": null,
-      "settled_at": null
+      "score_home": 4,
+      "score_away": 0,
+      "outcome": "home",
+      "settled_at": "2026-12-01T12:02:10.555Z"
     },
     {
       "league_id": "PPL",
@@ -113,10 +113,10 @@
       "rating_away": 1507.8,
       "jogos_home": 11,
       "jogos_away": 11,
-      "score_home": null,
-      "score_away": null,
-      "outcome": null,
-      "settled_at": null
+      "score_home": 1,
+      "score_away": 1,
+      "outcome": "draw",
+      "settled_at": "2026-12-01T12:02:10.555Z"
     }
   ]
 }

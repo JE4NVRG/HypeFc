@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-01",
+  "mode": "live",
+  "issued_at": "2026-12-01T12:02:04.361Z",
+  "model": {
+    "name": "elo+poisson",
+    "k": 20,
+    "home_advantage": 70
+  },
+  "gate": "os dois times com >= 5 jogos na temporada",
+  "seasons": [
+    2026
+  ],
+  "leagues": 1,
+  "matches": [
+    {
+      "league_id": "PL",
+      "league_name": "Premier League",
+      "home": "Coventry City",
+      "away": "Ipswich Town",
+      "kickoff": "2026-12-01T20:00Z",
+      "prob": {
+        "home": 0.46210643890277064,
+        "draw": 0.25793475135974375,
+        "away": 0.2799588097374855
+      },
+      "favorito": "home",
+      "rating_home": 1465.7,
+      "rating_away": 1471.7,
+      "jogos_home": 12,
+      "jogos_away": 12,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    }
+  ]
+}
