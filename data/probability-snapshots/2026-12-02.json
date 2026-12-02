@@ -1,0 +1,437 @@
+{
+  "date": "2026-12-02",
+  "mode": "live",
+  "issued_at": "2026-12-02T12:02:40.555Z",
+  "model": {
+    "name": "elo+poisson",
+    "k": 20,
+    "home_advantage": 70
+  },
+  "gate": "os dois times com >= 5 jogos na temporada",
+  "seasons": [
+    2026
+  ],
+  "leagues": 3,
+  "matches": [
+    {
+      "league_id": "BSA",
+      "league_name": "Brasileirao",
+      "home": "Athletico-PR",
+      "away": "São Paulo",
+      "kickoff": "2026-12-03T00:30Z",
+      "prob": {
+        "home": 0.5303860104684176,
+        "draw": 0.24670101383789977,
+        "away": 0.22291297569368265
+      },
+      "favorito": "home",
+      "rating_home": 1516.6,
+      "rating_away": 1476.2,
+      "jogos_home": 37,
+      "jogos_away": 37,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "BSA",
+      "league_name": "Brasileirao",
+      "home": "Bahia",
+      "away": "Atlético-MG",
+      "kickoff": "2026-12-03T00:30Z",
+      "prob": {
+        "home": 0.5047766538210149,
+        "draw": 0.2515558042851453,
+        "away": 0.2436675418938399
+      },
+      "favorito": "home",
+      "rating_home": 1526.2,
+      "rating_away": 1503.4,
+      "jogos_home": 37,
+      "jogos_away": 37,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "BSA",
+      "league_name": "Brasileirao",
+      "home": "Cruzeiro",
+      "away": "Internacional",
+      "kickoff": "2026-12-03T00:30Z",
+      "prob": {
+        "home": 0.6646637952392122,
+        "draw": 0.20918922439496684,
+        "away": 0.12614698036582098
+      },
+      "favorito": "home",
+      "rating_home": 1599,
+      "rating_away": 1459.8,
+      "jogos_home": 37,
+      "jogos_away": 37,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "BSA",
+      "league_name": "Brasileirao",
+      "home": "Flamengo",
+      "away": "Chapecoense",
+      "kickoff": "2026-12-03T00:30Z",
+      "prob": {
+        "home": 0.7868535106285243,
+        "draw": 0.15741136501154782,
+        "away": 0.05573512435992792
+      },
+      "favorito": "home",
+      "rating_home": 1637.4,
+      "rating_away": 1383.9,
+      "jogos_home": 37,
+      "jogos_away": 37,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "BSA",
+      "league_name": "Brasileirao",
+      "home": "Grêmio",
+      "away": "Mirassol",
+      "kickoff": "2026-12-03T00:30Z",
+      "prob": {
+        "home": 0.4437105486735521,
+        "draw": 0.2600043666908058,
+        "away": 0.2962850846356422
+      },
+      "favorito": "home",
+      "rating_home": 1465.2,
+      "rating_away": 1483.6,
+      "jogos_home": 37,
+      "jogos_away": 37,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "BSA",
+      "league_name": "Brasileirao",
+      "home": "Palmeiras",
+      "away": "Coritiba",
+      "kickoff": "2026-12-03T00:30Z",
+      "prob": {
+        "home": 0.6366705690129075,
+        "draw": 0.2186575599802432,
+        "away": 0.14467187100684925
+      },
+      "favorito": "home",
+      "rating_home": 1590,
+      "rating_away": 1472.9,
+      "jogos_home": 37,
+      "jogos_away": 37,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "BSA",
+      "league_name": "Brasileirao",
+      "home": "Red Bull Bragantino",
+      "away": "Fluminense",
+      "kickoff": "2026-12-03T00:30Z",
+      "prob": {
+        "home": 0.3906930328008309,
+        "draw": 0.2635518887323093,
+        "away": 0.3457550784668599
+      },
+      "favorito": "home",
+      "rating_home": 1492.1,
+      "rating_away": 1546.4,
+      "jogos_home": 37,
+      "jogos_away": 37,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "BSA",
+      "league_name": "Brasileirao",
+      "home": "Remo",
+      "away": "Corinthians",
+      "kickoff": "2026-12-03T00:30Z",
+      "prob": {
+        "home": 0.3985258132963032,
+        "draw": 0.2632615450336602,
+        "away": 0.3382126416700367
+      },
+      "favorito": "home",
+      "rating_home": 1423.9,
+      "rating_away": 1473,
+      "jogos_home": 37,
+      "jogos_away": 37,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "BSA",
+      "league_name": "Brasileirao",
+      "home": "Santos",
+      "away": "Botafogo",
+      "kickoff": "2026-12-03T00:30Z",
+      "prob": {
+        "home": 0.5822306910365265,
+        "draw": 0.23459173959430307,
+        "away": 0.18317756936917046
+      },
+      "favorito": "home",
+      "rating_home": 1528.3,
+      "rating_away": 1451.5,
+      "jogos_home": 37,
+      "jogos_away": 37,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "BSA",
+      "league_name": "Brasileirao",
+      "home": "Vasco da Gama",
+      "away": "Vitória",
+      "kickoff": "2026-12-03T00:30Z",
+      "prob": {
+        "home": 0.5414905645217073,
+        "draw": 0.2443622432740546,
+        "away": 0.21414719220423817
+      },
+      "favorito": "home",
+      "rating_home": 1509.4,
+      "rating_away": 1461.3,
+      "jogos_home": 37,
+      "jogos_away": 37,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "PL",
+      "league_name": "Premier League",
+      "home": "Chelsea",
+      "away": "Crystal Palace",
+      "kickoff": "2026-12-02T19:30Z",
+      "prob": {
+        "home": 0.5428145367295241,
+        "draw": 0.24407405348214825,
+        "away": 0.21311140978832754
+      },
+      "favorito": "home",
+      "rating_home": 1485.3,
+      "rating_away": 1436.3,
+      "jogos_home": 12,
+      "jogos_away": 12,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "PL",
+      "league_name": "Premier League",
+      "home": "Hull City",
+      "away": "Nottingham Forest",
+      "kickoff": "2026-12-02T19:30Z",
+      "prob": {
+        "home": 0.5192389760817101,
+        "draw": 0.24890710528971474,
+        "away": 0.23185391862857516
+      },
+      "favorito": "home",
+      "rating_home": 1508.9,
+      "rating_away": 1476.1,
+      "jogos_home": 12,
+      "jogos_away": 12,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "PL",
+      "league_name": "Premier League",
+      "home": "Liverpool",
+      "away": "Sunderland",
+      "kickoff": "2026-12-02T19:30Z",
+      "prob": {
+        "home": 0.5846668036082909,
+        "draw": 0.23394877565794475,
+        "away": 0.1813844207337644
+      },
+      "favorito": "home",
+      "rating_home": 1536.4,
+      "rating_away": 1457.8,
+      "jogos_home": 12,
+      "jogos_away": 12,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "PL",
+      "league_name": "Premier League",
+      "home": "Manchester City",
+      "away": "Leeds United",
+      "kickoff": "2026-12-02T19:30Z",
+      "prob": {
+        "home": 0.47713198228398207,
+        "draw": 0.25593678038007084,
+        "away": 0.2669312373359471
+      },
+      "favorito": "home",
+      "rating_home": 1529.7,
+      "rating_away": 1525.5,
+      "jogos_home": 12,
+      "jogos_away": 12,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "PL",
+      "league_name": "Premier League",
+      "home": "AFC Bournemouth",
+      "away": "Brighton & Hove Albion",
+      "kickoff": "2026-12-02T20:15Z",
+      "prob": {
+        "home": 0.4798714700244541,
+        "draw": 0.2555431478052801,
+        "away": 0.2645853821702658
+      },
+      "favorito": "home",
+      "rating_home": 1531,
+      "rating_away": 1525,
+      "jogos_home": 12,
+      "jogos_away": 12,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "PL",
+      "league_name": "Premier League",
+      "home": "Aston Villa",
+      "away": "Everton",
+      "kickoff": "2026-12-02T20:15Z",
+      "prob": {
+        "home": 0.46144371579302434,
+        "draw": 0.2580165559467988,
+        "away": 0.2805397282601768
+      },
+      "favorito": "home",
+      "rating_home": 1502,
+      "rating_away": 1508.4,
+      "jogos_home": 12,
+      "jogos_away": 12,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "PL",
+      "league_name": "Premier League",
+      "home": "Brentford",
+      "away": "Arsenal",
+      "kickoff": "2026-12-02T20:15Z",
+      "prob": {
+        "home": 0.4086688616399651,
+        "draw": 0.262762700317796,
+        "away": 0.3285684380422389
+      },
+      "favorito": "home",
+      "rating_home": 1526.6,
+      "rating_away": 1568.7,
+      "jogos_home": 12,
+      "jogos_away": 12,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "PL",
+      "league_name": "Premier League",
+      "home": "Newcastle United",
+      "away": "Manchester United",
+      "kickoff": "2026-12-02T20:15Z",
+      "prob": {
+        "home": 0.5404955621490333,
+        "draw": 0.24457751882984585,
+        "away": 0.21492691902112093
+      },
+      "favorito": "home",
+      "rating_home": 1502.2,
+      "rating_away": 1454.9,
+      "jogos_home": 12,
+      "jogos_away": 12,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "PD",
+      "league_name": "La Liga",
+      "home": "Real Sociedad",
+      "away": "Real Madrid",
+      "kickoff": "2026-12-02T18:00Z",
+      "prob": {
+        "home": 0.38072245140538746,
+        "draw": 0.2637997472044983,
+        "away": 0.3554778013901142
+      },
+      "favorito": "home",
+      "rating_home": 1504.9,
+      "rating_away": 1566.1,
+      "jogos_home": 14,
+      "jogos_away": 14,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    },
+    {
+      "league_id": "PD",
+      "league_name": "La Liga",
+      "home": "Barcelona",
+      "away": "Atlético Madrid",
+      "kickoff": "2026-12-02T20:30Z",
+      "prob": {
+        "home": 0.5033226201222223,
+        "draw": 0.25180865760211507,
+        "away": 0.24486872227566267
+      },
+      "favorito": "home",
+      "rating_home": 1602.7,
+      "rating_away": 1580.8,
+      "jogos_home": 14,
+      "jogos_away": 14,
+      "score_home": null,
+      "score_away": null,
+      "outcome": null,
+      "settled_at": null
+    }
+  ]
+}

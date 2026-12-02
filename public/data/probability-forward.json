@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-01T12:02:10.850Z",
+  "generated_at": "2026-12-02T12:02:48.535Z",
   "kind": "forward",
   "definition": "Registro EM PRODUCAO: cada probabilidade foi gravada antes do jogo (data de emissao no snapshot) e liquidada depois. Nao confundir com o backtest, que mede o modelo no passado.",
   "source": "ESPN (site.api.espn.com)",
   "counts": {
-    "dias_gravados": 46,
-    "partidas_gravadas": 561,
-    "partidas_liquidadas": 538,
-    "pendentes": 4
+    "dias_gravados": 47,
+    "partidas_gravadas": 581,
+    "partidas_liquidadas": 539,
+    "pendentes": 23
   },
   "metrics": {
-    "n": 538,
-    "brier": 0.611,
-    "log_loss": 1.02,
-    "top_pick_hit_rate": 0.4851,
+    "n": 539,
+    "brier": 0.6106,
+    "log_loss": 1.0195,
+    "top_pick_hit_rate": 0.4861,
     "calibration": [
       {
         "bucket": "0-20%",
@@ -23,15 +23,15 @@
       },
       {
         "bucket": "20-40%",
-        "n": 1087,
+        "n": 1089,
         "predicted": 0.2754,
-        "observed": 0.2695
+        "observed": 0.2691
       },
       {
         "bucket": "40-60%",
-        "n": 445,
-        "predicted": 0.4835,
-        "observed": 0.4944
+        "n": 446,
+        "predicted": 0.4834,
+        "observed": 0.4955
       },
       {
         "bucket": "60-80%",
@@ -40,7 +40,7 @@
         "observed": 0.85
       }
     ],
-    "mean_abs_error_pp": 2.06
+    "mean_abs_error_pp": 2.12
   },
   "days": [
     {
@@ -317,6 +317,12 @@
       "date": "2026-12-01",
       "mode": "live",
       "total": 1,
+      "settled": 1
+    },
+    {
+      "date": "2026-12-02",
+      "mode": "live",
+      "total": 20,
       "settled": 0
     }
   ],

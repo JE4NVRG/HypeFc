@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T12:01:41.174Z",
+  "generated_at": "2026-12-02T12:02:15.599Z",
   "season": 2026,
   "model": {
     "name": "elo+poisson",
@@ -43,16 +43,16 @@
       "league_name": "Premier League",
       "slug": "eng.1",
       "season": 2026,
-      "matches": 120,
+      "matches": 121,
       "teams": 20,
       "ratings": {
         "Arsenal": 1568.7,
-        "Coventry City": 1465.7,
+        "Coventry City": 1473.9,
         "Hull City": 1508.9,
         "Manchester United": 1454.9,
         "Everton": 1508.4,
         "Crystal Palace": 1436.3,
-        "Ipswich Town": 1471.7,
+        "Ipswich Town": 1463.5,
         "Sunderland": 1457.8,
         "Nottingham Forest": 1476.1,
         "Leeds United": 1525.5,

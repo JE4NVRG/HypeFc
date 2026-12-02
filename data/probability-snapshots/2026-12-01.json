@@ -29,10 +29,10 @@
       "rating_away": 1471.7,
       "jogos_home": 12,
       "jogos_away": 12,
-      "score_home": null,
-      "score_away": null,
-      "outcome": null,
-      "settled_at": null
+      "score_home": 2,
+      "score_away": 0,
+      "outcome": "home",
+      "settled_at": "2026-12-02T12:02:47.968Z"
     }
   ]
 }
