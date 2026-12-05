@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T12:01:41.351Z",
+  "generated_at": "2026-12-05T12:01:44.109Z",
   "season": 2026,
   "simulacoes": 5000,
   "metodo": "temporada simulada 5000 vezes a partir da tabela de pontos atual e do calendario da ESPN, com as probabilidades Elo+Poisson do proprio site; desempate por pontos e rating",
