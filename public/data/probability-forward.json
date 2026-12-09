@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T12:01:35.536Z",
+  "generated_at": "2026-12-09T12:01:08.736Z",
   "kind": "forward",
   "definition": "Registro EM PRODUCAO: cada probabilidade foi gravada antes do jogo (data de emissao no snapshot) e liquidada depois. Nao confundir com o backtest, que mede o modelo no passado.",
   "source": "ESPN (site.api.espn.com)",
